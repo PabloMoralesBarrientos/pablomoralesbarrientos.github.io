@@ -1,0 +1,732 @@
+<!DOCTYPE html>
+<html lang="es-CL">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="index,follow">
+<meta name="referrer" content="no-referrer">
+<title>Evaluación del dolor en personas mayores · Pablo Morales Barrientos</title>
+<style type="text/css">*{box-sizing:border-box}
+:root{--paper:#faf9f5;--ink:#192f41;--accent:#12645e;--soft:#50616b;--rule:#dedfd8;--type:Georgia,'Times New Roman',serif;--ease:.2s ease}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.62 'Segoe UI',system-ui,sans-serif;min-height:100vh;display:flex;flex-direction:column}
+main{flex:1}
+a{color:inherit;text-decoration:none}
+button,summary{color:inherit;font:inherit;cursor:pointer}
+button{border:0;background:none}
+a:focus-visible,summary:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:3px solid #b96328;outline-offset:4px}
+.wrap{width:min(86%,1160px);margin-inline:auto}
+.skip{position:absolute;left:2rem;top:-15rem;background:white;padding:12px;z-index:99}
+.skip:focus{top:0}
+header{position:relative;z-index:5;border-bottom:1px solid var(--rule)}
+.head,.foot,.profiles,nav,summary,.profiles a,.label,.tabs{display:flex;align-items:center}
+.head,.foot{justify-content:space-between}
+.head{height:80px}
+.logo{font:600 32px/1 var(--type);letter-spacing:-2.5px}
+.logo span{color:var(--accent);margin-left:2px}
+#menu{display:none}
+nav{gap:clamp(24px,3vw,46px);font-size:15px;font-weight:500}
+nav>a,summary{padding:10px 0;position:relative;transition:color var(--ease)}
+nav a:hover,summary:hover,nav [aria-current],summary.active{color:var(--accent)}
+nav>a[aria-current]:after,summary.active:after{content:'';position:absolute;bottom:1px;left:0;right:0;height:2px;background:var(--accent)}
+summary{gap:8px;list-style:none}
+summary::-webkit-details-marker{display:none}
+details{position:relative}
+details[open] summary svg{transform:rotate(180deg)}
+.dropdown{position:absolute;top:calc(100% + 9px);right:-24px;width:335px;background:#fffefa;padding:8px;border:1px solid var(--rule);border-radius:12px;box-shadow:0 12px 36px #152f4114}
+.dropdown a{display:block;line-height:1.45;padding:11px 16px;border-radius:7px}
+.dropdown a:hover,.dropdown a[aria-current]{background:#eaf2ef}
+h1,h2,h3,p{margin:0}
+h1,h2,h3{font:400 1em/1.12 var(--type);text-wrap:balance}
+h1{font-size:clamp(42px,4.52vw,63px);letter-spacing:-.042em}
+h2{font-size:clamp(30px,2.8vw,40px);letter-spacing:-.04em}
+h3{font-size:26px;letter-spacing:-.025em}
+.hero{overflow:hidden;position:relative}
+.intro{display:grid;grid-template-columns:62% 38%;align-items:center;padding:clamp(46px,4.6vw,72px) 0}
+.label{color:var(--accent);font-size:12px;font-weight:650;letter-spacing:.175em;text-transform:uppercase;gap:13px;line-height:1.5}
+.label:before{content:'';width:33px;height:2px;background:var(--accent)}
+.bio{position:relative;z-index:1}
+.bio h1{margin:15px 0 22px}
+p{color:#3f5260;max-width:62ch}
+.bio p{max-width:min(95%,620px);font-size:clamp(16px,1.23vw,18px);line-height:1.65}
+p+p{margin-top:10px}
+.profiles{flex-wrap:wrap;gap:12px;margin-top:26px}
+.profiles a{gap:9px;font-size:14px;font-weight:550;border:1px solid #d4d9d5;padding:9px 15px;border-radius:24px;background:#fffefa;transition:all var(--ease)}
+.profiles a:hover{border-color:var(--accent);transform:translateY(-2px)}
+.profiles svg{width:18px;height:18px}
+.profiles a:after{content:'↗';color:#5f7074;font:16px Arial,sans-serif;margin-left:3px}
+.portrait{position:relative;display:grid;place-items:center;isolation:isolate;padding-left:9%}
+.photo{width:clamp(235px,23.2vw,310px);aspect-ratio:1;border-radius:50%;position:relative;background:#e5e0d6;box-shadow:0 0 0 9px var(--paper)}
+.photo img{width:100%;height:100%;border-radius:inherit;object-fit:cover;object-position:50% 6%;display:block}
+.photo:after{content:'';position:absolute;inset:-20px;border:1px solid #417d7666;border-radius:50%}
+.photo:before{content:'';position:absolute;width:11px;height:11px;border-radius:50%;background:#177b70;top:6%;right:15%;box-shadow:0 0 0 5px var(--paper);z-index:1}
+.contours{position:absolute;inset:-36% -63% -32% -14%;z-index:-1;mask-image:linear-gradient(90deg,transparent,#000 25%)}
+.contours svg{width:100%;height:100%}
+.lines{border-top:1px solid var(--rule);padding:38px 0 64px}
+.lines h2{margin-bottom:25px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.envejecimiento{--tint:#e1eeea;--tone:#245e55;--line:#3f8378}
+.formacion{--tint:#e5edf6;--tone:#264d75;--line:#527ba4}
+.otras{--tint:#f6eadf;--tone:#804528;--line:#b86c42}
+.ciencia{--tint:#dfefeb;--tone:#225850;--line:#3f8378}
+.card,.banner{border-radius:16px;background:var(--tint);color:var(--tone);position:relative;overflow:hidden;isolation:isolate}
+.card{display:flex;align-items:start;justify-content:space-between;min-height:clamp(215px,17.5vw,246px);padding:26px;gap:12px;transition:transform var(--ease),box-shadow var(--ease)}
+.card span{font:400 clamp(22px,1.95vw,28px)/1.17 var(--type);letter-spacing:-.028em;max-width:19ch}
+.card .arrow{flex:none;width:38px;height:38px;border-radius:50%;background:#ffffffb5;padding:9px;transition:background var(--ease),color var(--ease)}
+.card:hover{transform:translateY(-4px);box-shadow:0 10px 20px #192f410c}
+.card:hover .arrow{color:white;background:var(--tone)}
+.art{width:100%;position:absolute;bottom:0;left:0;height:49%;color:var(--line);z-index:-1;pointer-events:none}
+.foot{padding:22px 0 26px;border-top:1px solid var(--rule);font-size:14px;color:var(--soft)}
+.inner{padding:30px 0 70px}
+.back,.action,.archive a{font-size:15px;color:var(--accent);font-weight:600}
+.back:hover,.action:hover,.archive a:hover{text-decoration:underline;text-underline-offset:4px}
+.banner{margin:24px auto 42px;padding:clamp(30px,4vw,62px)}
+.banner h1{font-size:clamp(35px,4vw,58px);max-width:68%;margin-top:14px}
+.banner .label{color:var(--tone)}
+.banner .label:before{background:currentColor}
+.banner .art{width:52%;height:min(74%,15vw);left:auto;right:-3%;mask-image:linear-gradient(90deg,transparent,#000 46%)}
+.research h2{margin-bottom:21px}
+.tabs{border-bottom:1px solid #ced8d6;gap:clamp(15px,3vw,36px);flex-wrap:wrap}
+.tabs button{padding:10px 0 14px;font-size:16px;font-weight:550;margin-bottom:-1px;border-bottom:3px solid transparent}
+.tabs [aria-selected=true],.tabs button:hover{border-color:var(--accent);color:var(--accent)}
+.panels [role=tabpanel]{padding:45px 10px;text-align:center}
+.panels p{margin:10px auto 0;font-size:16px}
+.panels svg{color:var(--accent);width:33px;height:33px;margin-bottom:13px}
+.open{display:grid;grid-template-columns:1fr 1fr;gap:8%;padding:6px 0}
+.open h2{font-size:32px;margin-bottom:16px}
+.open a{display:inline-block;margin:14px 0 20px;text-decoration:underline;text-underline-offset:4px}
+@media(max-width:1050px){
+.card{padding:21px;gap:5px;min-height:224px}
+.card .arrow{width:31px;height:31px;padding:7px}
+.wrap{width:89%}.bio h1{font-size:4.8vw}.card span{font-size:22px}.profiles a{padding:8px 13px}
+}
+@media(max-width:840px){
+.wrap{width:90%}.head{height:70px}
+.intro{grid-template-columns:65% 35%}
+.bio p{max-width:98%}.photo{width:23vw}.bio h1{font-size:5.15vw}
+.card{padding:18px;min-height:220px}.cards{gap:14px}.card span{font-size:20px;hyphens:auto}
+.art{height:42%}.profiles{gap:8px}.profiles a{font-size:13px;gap:7px;padding:9px 11px}
+}
+@media(max-width:730px){
+.wrap{width:89%}.head{height:66px}.logo{font-size:28px}
+#menu{display:grid;place-items:center;width:44px;height:44px;margin-right:-8px}
+nav{display:none;position:absolute;top:100%;left:0;width:100%;background:var(--paper);border-block:1px solid var(--rule);padding:12px 5.5% 20px;box-shadow:0 15px 22px #16283012}
+nav.shown,nav>a{display:block}.dropdown{position:static;width:100%;box-shadow:none;margin:6px 0}.dropdown a{font-size:14px}
+nav>a[aria-current]:after,summary.active:after{display:none}nav>a[aria-current]{font-weight:700}
+.intro{display:flex;flex-direction:column-reverse;gap:39px;text-align:center;padding:40px 0 34px}
+.portrait{padding-left:0;width:100%}.photo{width:clamp(152px,35vw,195px);box-shadow:0 0 0 6px var(--paper)}.photo:after{inset:-13px}.photo:before{width:8px;height:8px}
+.contours{inset:-25% -28%;mask-image:linear-gradient(0deg,transparent,#000 19%,#000 84%,transparent)}
+.bio h1{font-size:clamp(36px,8.8vw,48px);margin:13px 0 17px}
+.bio .label,.profiles{justify-content:center}.label{font-size:10.5px;letter-spacing:.14em}.bio .label:before{display:none}
+.bio p{font-size:16px;line-height:1.55;max-width:520px;margin-inline:auto}
+.profiles{margin-top:20px;gap:7px}.profiles a{padding:9px 11px;gap:6px}.profiles a:after{display:none}
+.profiles svg{width:16px;height:16px}.lines{padding:30px 0 40px}.lines h2{margin-bottom:19px}
+.cards,.open{grid-template-columns:1fr;gap:16px}.card{padding:23px;min-height:193px}
+.card span{font-size:25px;max-width:19ch}.card .arrow{width:36px;height:36px}
+.foot{font-size:12px}.banner{padding:25px 21px 108px;margin:18px 0 30px}
+.banner h1{max-width:100%;font-size:clamp(32px,7vw,40px);text-wrap:initial}.banner .art{width:100%;height:100px;mask-image:none;right:0}
+.tabs{gap:3px 17px}.tabs button{font-size:15px;padding:9px 0}.open h2{font-size:28px}.open p{font-size:16px}
+.inner{padding:20px 0 38px}.panels [role=tabpanel]{padding:30px 4px}.research h2{margin-bottom:12px}
+}
+@media(max-width:370px){.profiles a{font-size:12px;padding:9px 7px}.profiles{gap:5px}.card span{font-size:22px}.card{min-height:185px}.label{letter-spacing:.08em}.foot{font-size:11px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+@media(min-width:1051px) and (max-height:880px){
+.head{height:70px}
+.intro{padding:38px 0}
+.bio h1{margin:11px 0 16px}
+.bio p{max-width:96%;font-size:17px;line-height:1.55}
+.profiles{margin-top:21px}
+.photo{width:min(21vw,274px)}
+.lines{padding:27px 0 38px}
+.lines h2{margin-bottom:20px;font-size:35px}
+.card{min-height:205px;padding:22px}
+.card span{font-size:clamp(21px,1.95vw,26px)}
+.card .art{height:46%}
+}
+@media(min-width:731px) and (max-width:1050px){
+.card span{hyphens:auto;overflow-wrap:anywhere}
+.card .art{height:39%}
+}
+@media(max-width:730px){
+.bio h1{letter-spacing:-.04em}
+.card span{overflow-wrap:anywhere}
+.banner h1{hyphens:auto;overflow-wrap:anywhere}
+}
+@media(max-width:420px){
+.card span{font-size:22px}
+.card{padding:18px}
+}</style>
+<style type="text/css">.eq-entry,.eq-links,.eq-tools,.eq-flow,.eq-arms>div,.eq-endpoint,.eq-bar,#legend,.eq-axis,.eq-change{display:flex;align-items:center}
+.eq-entry{gap:32px;justify-content:space-between;border-block:1px solid var(--rule);padding:32px 0}
+.eq-entry+.eq-entry{border-top:0}
+.eq-kicker,.eq-endpoint small,.eq-steps li:before{font-size:12px;text-transform:uppercase;letter-spacing:.12em;font-weight:650;color:#864323}
+.eq-entry h3{font-size:clamp(26px,3vw,34px);margin:9px 0}
+.eq-entry h3 a:hover{color:var(--accent)}
+.eq-entry p{font-size:16px;max-width:68ch}
+.eq-links{gap:18px;flex-wrap:wrap;margin-top:24px}
+.eq-entry .eq-links{flex-direction:column;flex:none;margin:0;gap:9px}
+.eq-cta{display:inline-block;background:var(--accent);padding:11px 20px;border-radius:30px;color:white;font-size:15px;font-weight:600}
+.eq-cta:hover{background:var(--ink)}
+.eq-top{margin:27px 0 24px;border-left:3px solid #b9683d;padding-left:24px}
+.eq-top h1{font-size:clamp(36px,4.1vw,52px);margin:8px 0 9px;letter-spacing:-.038em}
+.eq-top p{font-size:16px;max-width:none}
+.eq .tabs{scroll-margin-top:10px}
+.eq .panels [role=tabpanel]{padding:32px 0 0;text-align:left}
+.eq .panels p{margin:12px 0 0;line-height:1.65;max-width:85ch}
+.eq h2{font-size:clamp(28px,2.6vw,35px);letter-spacing:-.035em}
+.eq h3{font-size:25px;line-height:1.23}
+.eq .eq-kicker+h2,.eq .eq-kicker+h3{margin-top:13px}
+.eq p+h3,.eq .eq-limit,.eq .eq-design{margin-top:32px}
+.eq-grid,.eq-results{display:grid;grid-template-columns:1.4fr 1fr;gap:5%;align-items:start}
+.eq-note{background:#eaf1ee;padding:26px 28px;border-radius:13px}
+.eq button.action{padding:0;margin-top:15px;text-align:left}
+.eq-design,.eq-limit{border-top:1px solid var(--rule);padding-top:27px}
+.eq .panels .eq-source{font-size:14px;color:var(--soft);max-width:100%;margin-top:18px}
+.eq-flow{margin:22px 0 18px;gap:5%;text-align:center;position:relative;isolation:isolate}
+.eq-flow:before{content:'';position:absolute;inset:25% 14%;border:1px solid #96afa8;z-index:-1}
+.eq-endpoint{width:19%;min-height:155px;justify-content:center;flex-direction:column;background:#fffefa;border:1px solid #c5d4d0;border-radius:12px}
+.eq-endpoint strong{font:24px var(--type);margin-top:6px}
+.eq-arms{flex:1;display:grid;gap:14px}
+.eq-arms>div{padding:15px 18px;justify-content:space-between;gap:15px;border-radius:10px;min-height:72px;background:#deeee9;color:var(--accent);font-size:15px}
+.eq-arms>div+div{background:#f8e9df;color:#834425}
+.eq-arms b{padding:0 3px}
+.eq-paper h2{font-size:clamp(27px,2.6vw,34px);line-height:1.19;text-wrap:initial}
+.eq-steps,.eq-route{margin:17px 0 0;padding:0;list-style:none;font-size:16px;counter-reset:paso}
+.eq-steps li,.eq-route li{counter-increment:paso;display:flex;gap:16px;align-items:baseline}
+.eq-steps li{padding:10px 0;border-top:1px solid var(--rule)}
+.eq-steps li:before{content:counter(paso,decimal-leading-zero)}
+.eq-route li{position:relative;padding:6px 0 6px 30px}
+.eq-route li:before{position:absolute;left:0;font-weight:600;color:var(--accent);content:counter(paso)}
+.eq-tools{justify-content:space-between;gap:20px}
+.eq label,.eq select{font:600 15px/1.45 'Segoe UI',system-ui,sans-serif;color:var(--ink)}
+.eq select{cursor:pointer;background:#fffefa;border:1px solid #9bafa9;border-radius:7px;padding:10px;max-width:100%;font-weight:500}
+.eq select:focus-visible{outline:3px solid #b96328}
+.eq-tools select{margin-left:10px}
+.eq-results{margin-top:20px;grid-template-columns:minmax(0,1.75fr) minmax(310px,1fr);gap:24px;align-items:stretch}
+.eq-plot{--one:#12645e;--two:#ae5429;border:1px solid var(--rule);background:#fffefa;border-radius:13px;padding:20px 23px}
+.eq-plot.paired{--one:#738597;--two:#234b75}
+#legend{gap:24px;font-size:14px;font-weight:600;margin-bottom:12px}
+#legend span:before,.eq-change strong:before{content:'';display:inline-block;background:var(--one);width:10px;height:10px;border-radius:50%;margin-right:7px}
+#legend span+span:before,.eq-change+.eq-change strong:before{background:var(--two);border-radius:1px}
+#bars{font-variant-numeric:tabular-nums;--names:154px;--prob:94px}
+.eq-row{display:grid;grid-template-columns:var(--names) 1fr var(--prob);align-items:center;border-top:1px solid #ebedea;font-size:15px;padding:8px 0}
+.eq-row>div{background:linear-gradient(to right,#d9e2df 1px,transparent 1px) 0 0 / 20% 100%;border-right:1px solid #d9e2df}
+.eq-p{text-align:right;font-size:14px}
+.eq-row:nth-child(5){border-top:2px solid #c6d6d3;font-weight:650}
+.eq-bar{gap:6px;font-size:13px;line-height:21px}
+.eq-bar i{display:block;height:11px;flex:none;background:var(--one);border-radius:0 7px 7px 0}
+.eq-bar+.eq-bar i{background:var(--two);border-radius:0}
+.eq-axis{justify-content:space-between;margin:0 var(--prob) 0 var(--names);color:var(--soft);font-size:12px}
+.eq-axis span{width:0;display:grid;justify-content:center}
+.eq .eq-results .eq-source{font-size:13px;line-height:1.45}
+.eq-results .eq-note{padding:19px 23px}
+.eq-note select{display:block;width:100%;margin-top:8px}
+.eq .panels #trend svg{width:100%;height:auto;max-height:178px;display:block;margin:16px auto;fill:var(--soft);font:12px 'Segoe UI',sans-serif}
+#trend{--one:#12645e;--two:#a94c24}
+.eq-change{justify-content:space-between;gap:5px;font-size:14px;font-variant-numeric:tabular-nums;flex-wrap:wrap}
+.eq-change strong{min-width:41%;font-weight:600}
+.eq-change b{min-width:15%;text-align:right}
+.eq .panels #trend p{font-size:14px;line-height:1.52;border-top:1px solid #c3d4ce;padding-top:10px}
+.eq-sr{position:absolute;width:1px;height:1px;clip-path:inset(50%);overflow:hidden}
+.eq-scroll{overflow:auto;margin:18px 0 26px}
+.eq table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;font-size:15px;white-space:nowrap}
+.eq caption{text-align:left;font-weight:600;padding:0 0 9px;font-size:17px}
+.eq th,.eq td{padding:10px 15px;text-align:right;border-bottom:1px solid var(--rule)}
+.eq th{font-weight:550}.eq th:first-child{text-align:left}
+.eq thead{background:#e2eee9;color:#174f47}
+.eq tbody tr:last-child{background:#edece5;font-weight:600}
+.eq tr:hover{background:#f3ebdf}
+@media(max-width:1130px){
+.eq-results{grid-template-columns:minmax(0,1.6fr) minmax(278px,1fr)}
+.eq-results .eq-note,.eq-plot{padding:18px}
+.eq-row{grid-template-columns:1fr auto;padding:8px 0;row-gap:4px}
+.eq-row>div{grid-row:2;grid-column:1/-1}.eq-axis{margin:0}
+.eq-change{font-size:13px}.eq-change strong{min-width:0}
+.eq-arms>div{flex-direction:column;gap:3px}
+}
+@media(max-width:900px){
+.eq-entry,.eq-tools{align-items:start;flex-direction:column;gap:14px}
+.eq-entry .eq-links{flex-direction:row;gap:16px}
+.eq-tools select{display:block;margin:6px 0 0}
+.eq-grid,.eq-results{grid-template-columns:minmax(0,1fr);gap:24px}
+.eq-results .eq-note{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);column-gap:26px;align-content:start;align-items:end}
+#trend{grid-row:1 / 4;grid-column:2}
+.eq-note select{align-self:start}
+.eq-endpoint strong{font-size:19px}
+}
+@media(max-width:670px){
+.eq-top{padding-left:13px;margin:22px 0 15px}.eq-top h1{font-size:32px}
+.eq-kicker,.eq-endpoint small{font-size:10px}.eq-top p{font-size:14px}
+.eq-entry .eq-links{flex-direction:column;align-items:start}
+.eq .panels [role=tabpanel]{padding-top:24px}
+.eq-flow{flex-direction:column;gap:17px}
+.eq-flow:before{inset:12% 25%}
+.eq-endpoint{width:75%;min-height:70px}
+.eq-arms{grid-template-columns:1fr 1fr;gap:8px;width:100%}
+.eq-arms>div{font-size:14px;padding:12px 7px;justify-content:start;gap:10px}
+.eq-results .eq-note{display:block}
+.eq-note,.eq-plot{padding:16px}
+.eq-tools label{width:100%}.eq-tools select{width:100%;font-size:14px}
+.eq-row,.eq-p{font-size:13px}.eq-bar{font-size:12px;gap:3px}
+.eq-scroll{font-size:13px}.eq th,.eq td{padding:9px}
+.eq .panels #trend svg{max-width:340px}
+}
+@media(max-width:390px){.eq-plot{padding:13px}.eq-bar{font-size:11px}.eq-change{font-size:12px}
+.eq-arms{grid-template-columns:1fr}.eq-flow:before{inset:16% 49%}
+}
+</style>
+<style type="text/css">.pain .eq-note .eq-cta{margin-top:20px}
+.pain .origin p{max-width:92ch}
+.pain .choices{display:flex;flex-wrap:wrap;gap:9px;margin:20px 0 14px}
+.pain .choices button{font-size:15px;font-weight:550;padding:7px 17px;border:1px solid #b8ccc7;border-radius:30px;color:var(--accent)}
+.pain .choices button:hover{background:#e7efeb}
+.pain .choices [aria-pressed=true],.pain .choices [aria-pressed=true]:hover{background:var(--accent);color:white;border-color:var(--accent)}
+.pain .readout{font-size:16px;margin-bottom:20px}
+.pain .pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.pain .instrument{background:#fffefa;border:1px solid var(--rule);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.pain .instrument:only-child{grid-column:1/-1;display:grid;grid-template-columns:1fr 2fr}
+.pain .icopy{padding:20px 25px 23px;display:flex;flex:1;flex-direction:column}
+.pain .iname{font-size:15px;font-weight:600;color:var(--accent);margin-top:5px;line-height:1.4}
+.pain .instrument h3{font-size:28px}
+.pain .instrument p{font-size:15px;line-height:1.58}
+.pain .instrument .eq-source{display:flex;flex-wrap:wrap;gap:8px 16px;margin-top:auto;padding-top:18px;font-size:14px}
+.pain .eq-source a,.pain .inline{color:var(--accent);padding:0;font:inherit;text-align:left;text-decoration:underline;text-underline-offset:3px;text-decoration-color:#95b0a7}
+.pain .eq-source a:hover,.pain .inline:hover{text-decoration-color:currentColor}
+.pain .plate{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:105px;padding:16px 7%;background:#e6efeb;color:#165e55}
+.pain .instrument:nth-child(2) .plate{background:#f4eadf;color:#854423}
+.pain .ruler{width:100%;font-size:12px;font-weight:550}
+.pain .continuum{border-bottom:2px solid;position:relative;margin:16px 1px 21px}
+.pain .continuum:before,.pain .continuum:after,.pain .continuum i{content:'';position:absolute;top:1px;height:17px;width:2px;background:currentColor;transform:translateY(-50%)}
+.pain .continuum:after{right:0}
+.pain .continuum i{left:60%;height:30px;transform:translateY(-50%) rotate(12deg);width:3px;background:#a35025}
+.pain .numbers,.pain .ends,.pain .signals{display:flex;align-items:center;justify-content:space-between}
+.pain .numbers{font-size:16px;margin-bottom:7px}
+.pain .numbers span{width:30px;text-align:center;line-height:30px}
+.pain .numbers span:nth-child(7){background:#914821;border-radius:50%;color:white}
+.pain .signals{width:100%;gap:5px;align-items:start;justify-content:space-evenly}
+.pain .signals span{text-align:center;font-size:13px;font-weight:550}
+.pain .signals svg{display:block;width:29px;height:29px;fill:none;color:inherit;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.55;margin:0 auto 8px}
+.pain .regions{display:grid;grid-template-columns:1fr 1fr;gap:12px 20px;margin-bottom:18px}
+.pain .regions b{font-weight:600}
+.pain .plate small{text-align:center}
+.pain table{white-space:normal;min-width:610px}
+.pain th,.pain td{text-align:left;vertical-align:top}
+.pain td:last-child,.pain thead th:last-child{text-align:right}
+.pain details{border-bottom:1px solid var(--rule);padding:17px 0}
+.pain details summary{display:flex;gap:20px;justify-content:space-between;color:var(--accent);font-size:16px;font-weight:600}
+.pain details summary:after{content:'+';font-size:21px;line-height:1}
+.pain details[open] summary:after{content:'−'}
+.pain .selection{padding:0;list-style:none;font-size:15px}
+.pain .selection li{padding:7px 0;border-block-end:1px solid #c4d9d3}
+.pain .selection b{display:inline-block;min-width:3.5em;color:var(--accent);font-size:18px}
+@media(max-width:1050px){
+.pain .plate{padding-inline:4%}.pain .signals span{font-size:12px}
+}
+@media(max-width:850px){
+.pain .pair,.pain .instrument:only-child{grid-template-columns:minmax(0,1fr)}
+.pain .choices button{font-size:14px;padding:6px 12px}
+.pain .icopy{padding:18px}.pain .numbers span{width:24px;line-height:24px}
+.pain .plate{padding:22px 5%}
+}
+@media(max-width:470px){
+.pain .signals{flex-wrap:wrap;row-gap:16px}
+.pain .signals span{min-width:27%;max-width:32%}
+.pain .ends{font-size:11px;gap:10px}
+.pain .numbers{font-size:14px}
+.pain .choices{gap:7px}
+.pain .choices button{font-size:13px;padding:6px 10px}
+.pain .instrument h3{font-size:24px}
+}
+</style>
+</head>
+<body data-view="envejecimiento">
+<a class="skip" href="#contenido">Ir al contenido</a>
+<header>
+  <div class="wrap head">
+    <a href="index.html" class="logo" aria-label="Pablo Morales Barrientos, inicio">PMB<span>.</span></a>
+    <button id="menu" aria-controls="nav" aria-expanded="false" aria-label="Menú principal"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M2 5h20M2 12h20M2 19h20" /></svg></button>
+    <nav id="nav" aria-label="Principal">
+      <a href="index.html" data-link="inicio">Inicio</a>
+      <details id="lineas-menu">
+        <summary>Líneas de investigación <svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="m3 6 5 5 5-5" /></svg></summary>
+        <div class="dropdown">
+          <a href="envejecimiento.html" data-link="envejecimiento">Envejecimiento y determinantes sociales</a>
+          <a href="formacion.html" data-link="formacion">Formación en profesionales de salud</a>
+          <a href="otras.html" data-link="otras">Otras temáticas</a>
+        </div>
+      </details>
+    </nav>
+  </div>
+</header>
+<main id="contenido">
+<article class="wrap inner eq pain">
+  <a class="back" href="envejecimiento.html">← Envejecimiento y determinantes sociales</a>
+  <div class="eq-top">
+    <div class="eq-kicker">Revisión de alcance · Kinesiología · 2026</div>
+    <h1>Evaluación del dolor en personas mayores</h1>
+    <p>De la intensidad del dolor a su impacto en la vida cotidiana</p>
+  </div>
+  <div class="tabs" data-study role="tablist" aria-label="Secciones de la revisión"></div>
+  <div class="panels"></div>
+  <noscript>Activa JavaScript para consultar las fichas de los instrumentos.</noscript>
+</article>
+
+<template data-section="resena">
+  <div class="eq-grid">
+    <div>
+      <h2>¿Qué se investigó?</h2>
+      <p>Dos personas pueden describir un dolor de la misma intensidad. Una sigue caminando hasta el almacén y la otra ha dejado de salir de casa. ¿Qué nos falta preguntar para entender esa diferencia?</p>
+      <p>En las personas mayores, el dolor puede limitar la autonomía y afectar la calidad de vida. Cuando cuesta expresarlo, también puede pasar inadvertido, subestimarse o recibir menos atención de la necesaria.</p>
+      <p>Revisamos 46 estudios para identificar cómo se evaluó el dolor, en qué contextos se usó cada instrumento y qué se pudo conocer sobre la vida diaria de las personas.</p>
+    </div>
+    <aside class="eq-note">
+      <h3>¿Qué se observó?</h3>
+      <p>En los estudios predominó la medición de la intensidad del dolor, sobre todo en problemas de rodilla, cadera y columna. Pocos recurrieron a la observación de conductas cuando la persona tenía dificultades para comunicar lo que sentía.</p>
+      <button class="eq-cta" data-open-tab="instrumentos">Explorar los instrumentos →</button>
+    </aside>
+  </div>
+  <section class="eq-design origin">
+    <div class="eq-kicker">Universidad Católica del Maule · Talca, 2024</div>
+    <h3>De la tesis de pregrado a la publicación</h3>
+    <p><strong>Natalia Tobar González, Maximiliano Ramírez Figueroa y Bethsabé Zamora Becerra</strong> desarrollaron esta investigación como tesis de pregrado en la Escuela de Kinesiología. Su trabajo dio origen al artículo que publicamos en 2026.</p>
+    <button class="action" data-open-tab="articulo">Ver la publicación →</button>
+  </section>
+</template>
+
+<template data-section="articulo">
+  <div class="eq-grid">
+    <section>
+      <div class="eq-kicker">Kinesiología · 2026 · Vol. 45, n.º 1 · pp. 67–74</div>
+      <h2>Instrumentos de evaluación del dolor en personas mayores y su implicancia en la práctica kinesiológica: una revisión de alcance</h2>
+      <p>Natalia Tobar-González, Maximiliano Ramírez-Figueroa, Bethsabé Zamora-Becerra y Pablo Morales-Barrientos.</p>
+      <div class="eq-links">
+        <a class="eq-cta" href="https://sites.google.com/view/revistakinesiologia/n%C3%BAmeros-previos/n%C3%BAmero-1-2026-vol-45/instrumentos-de-evaluaci%C3%B3n-del-dolor-en-personas-mayores-y-su-implicancia-e" target="_blank" rel="noopener">Artículo en la revista ↗</a>
+        <a class="action" href="https://sites.google.com/view/revistakinesiologia/n%C3%BAmeros-previos/n%C3%BAmero-1-2026-vol-45" target="_blank" rel="noopener">Índice del número ↗</a>
+      </div>
+    </section>
+    <aside class="eq-note">
+      <h3>¿Qué aporta esta revisión?</h3>
+      <p>Permite distinguir qué información recoge cada instrumento. Por ejemplo, medir cuánto duele una rodilla y preguntar si la persona puede subir escaleras aportan información complementaria.</p>
+      <p>La búsqueda se limitó a ScienceDirect. La frecuencia de uso en los estudios no permite concluir qué instrumento es más preciso.</p>
+      <button class="action" data-open-tab="anexos">Consultar el método →</button>
+    </aside>
+  </div>
+</template>
+
+<template data-section="instrumentos">
+  <h2>¿Qué queremos conocer del dolor?</h2>
+  <div class="choices" role="group" aria-label="Comparar instrumentos por aspecto del dolor">
+    <button data-topic="intensidad" aria-pressed="true">Intensidad</button>
+    <button data-topic="funcion" aria-pressed="false">Vida diaria</button>
+    <button data-topic="observacion" aria-pressed="false">Comunicación limitada</button>
+    <button data-topic="zonas" aria-pressed="false">Zonas del cuerpo</button>
+  </div>
+  <div class="readout" aria-live="polite" aria-atomic="true"></div>
+  <div class="pair"></div>
+  <p class="eq-source">Las ilustraciones son ejemplos educativos. Cada ficha combina el contexto descrito en la <button class="inline" data-open-tab="datos">tabla del artículo</button> con las fuentes enlazadas. Para una evaluación clínica se necesita la versión validada que corresponda.</p>
+</template>
+
+<template data-section="datos">
+  <h2>Instrumentos en los 46 estudios</h2>
+  <p>Algunos estudios combinaron dos instrumentos. Por eso un estudio puede aparecer en más de una fila. La tabla conserva las descripciones del artículo cuando no se informó una cifra.</p>
+  <div class="eq-scroll" tabindex="0" role="region" aria-label="Tabla de instrumentos y contextos">
+    <table>
+      <thead><tr><th scope="col">Instrumento</th><th scope="col">Qué recoge</th><th scope="col">Contextos descritos</th><th scope="col">Estudios</th></tr></thead>
+      <tbody id="pain-rows"></tbody>
+    </table>
+  </div>
+  <p class="eq-source">Fuente · Tobar-González y cols. (2026), tabla 1, p. 70. La publicación presenta ocho categorías. Siete identifican instrumentos o familias por su nombre y una agrupa escalas sin especificar. PACSLAC y su versión neerlandesa comparten una fila.</p>
+  <button class="action" data-open-tab="articulo">Consultar la publicación →</button>
+</template>
+
+<template data-section="anexos">
+  <div class="eq-grid">
+    <section>
+      <h2>Tres situaciones para discutir en clase</h2>
+      <p>Estos ejemplos ficticios muestran cómo cambia la pregunta de evaluación según el contexto.</p>
+      <details>
+        <summary>Una rodilla que duele al subir escaleras</summary>
+        <p>Una persona con artrosis señala que le duele menos la rodilla, pero aún evita las escaleras. ¿Mejoraron en la misma medida el dolor y la función?</p>
+        <p>La EVA o la NRS describen la intensidad. El WOMAC permite explorar además la rigidez y las dificultades en las actividades diarias.</p>
+        <button class="action" data-open-tab="instrumentos" data-show="funcion">Ver instrumentos de función →</button>
+      </details>
+      <details>
+        <summary>Un cambio de conducta durante el aseo</summary>
+        <p>Una persona con demencia avanzada hace una mueca al cambiar de postura. ¿Puede expresar lo que siente con palabras, gestos o alguna otra forma de comunicación?</p>
+        <p>Si le cuesta responder, la observación estructurada ayuda a describir el cambio. Conviene contrastarlo con su comportamiento habitual y explorar otras causas de malestar.</p>
+        <button class="action" data-open-tab="instrumentos" data-show="observacion">Comparar PAINAD y PACSLAC →</button>
+      </details>
+      <details>
+        <summary>Dolor que cambia de lugar con el tiempo</summary>
+        <p>Una persona recuerda dolor lumbar frecuente y molestias ocasionales en las manos. Una cifra única de intensidad deja fuera la distribución y la frecuencia. El estudio que empleó el TPI preguntó por cada región durante los tres meses previos.</p>
+        <button class="action" data-open-tab="instrumentos" data-show="zonas">Ver el TPI →</button>
+      </details>
+    </section>
+    <aside class="eq-note">
+      <h3>Cómo se hizo la revisión</h3>
+      <p>El equipo buscó estudios clínicos y reportes de caso publicados entre 2013 y 2023, en español o inglés, con personas de 60 años o más.</p>
+      <ol class="selection"><li><b>2.333</b> registros en ScienceDirect</li><li><b>123</b> artículos para lectura completa</li><li><b>46</b> estudios incluidos</li></ol>
+      <p>Tres revisores evaluaron los estudios de forma independiente. El artículo sigue PRISMA-ScR y presenta una síntesis descriptiva, sin metaanálisis ni evaluación formal del riesgo de sesgo.</p>
+      <button class="action" data-open-tab="articulo">Ver el método y la figura 1 →</button>
+    </aside>
+  </div>
+  <p class="eq-source">Lectura complementaria · <a href="https://www.nice.org.uk/guidance/ng97/resources/dementia-assessment-managementand-support-for-people-living-with-dementia-and-their-carers-pdf-1837760199109#page=30" target="_blank" rel="noopener">NICE, evaluación del dolor en personas con demencia, recomendaciones 1.8.3 a 1.8.5 ↗</a></p>
+</template>
+</main>
+<footer><div class="wrap foot"><span>Pablo Morales Barrientos</span><span>Talca, Chile</span></div></footer>
+<script>'use strict';
+const view = document.body.dataset.view;
+const menu = document.querySelector('#menu');
+const nav = document.querySelector('#nav');
+const lines = document.querySelector('#lineas-menu');
+const current = nav.querySelector('[data-link="'+view+'"]');
+current?.setAttribute('aria-current','page');
+if (lines.contains(current)) lines.querySelector('summary').classList.add('active');
+function closeMenu(){
+  lines.open=false;
+  nav.classList.remove('shown');
+  menu.setAttribute('aria-expanded','false');
+}
+menu.onclick=()=>{menu.setAttribute('aria-expanded', String(nav.classList.toggle('shown')));lines.open=false};
+document.addEventListener('click', e=>{
+  if(!lines.contains(e.target)) lines.open=false;
+  if(!e.target.closest('header')) closeMenu();
+});
+document.addEventListener('keydown', e=>{
+  if(e.key!=='Escape')return;
+  if(lines.open){lines.open=false;lines.querySelector('summary').focus()}
+  else if(nav.classList.contains('shown')){closeMenu();menu.focus()}
+});
+nav.addEventListener('focusout',e=>{if(e.relatedTarget && !nav.contains(e.relatedTarget)) closeMenu()});
+
+// Ilustraciones decorativas independientes de cualquier conjunto de datos.
+const svg=(box,body,cl='')=>'<svg aria-hidden="true" focusable="false" class="'+cl+'" viewBox="'+box+'" preserveAspectRatio="none" fill="none" stroke="currentColor" xmlns="http://www.w3.org/2000/svg">'+body+'</svg>';
+const path=(d,attrs='')=>'<path d="'+d+'" '+attrs+'/>';
+const circle=(x,y,r,attrs='')=>'<circle cx="'+x+'" cy="'+y+'" r="'+r+'" '+attrs+'/>';
+const repeat=(n,fn)=>Array.from({length:n},(_,i)=>fn(i)).join('');
+const fill='fill="currentColor" stroke="none"';
+const wave=document.querySelector('.contours');
+if(wave){
+  wave.innerHTML=svg('0 0 750 460',repeat(40,i=>{
+    const t=i/39;
+    return path('M-10 '+(214+128*t)+' C170 '+(145+302*t)+' 277 '+(425-273*t)+' 446 '+(164+120*t)+' S656 '+(60+350*t)+' 770 '+(23+272*t),'stroke="#478d85" stroke-width=".82" opacity=".39"')
+  })+repeat(4,i=>circle([82,462,498,520][i],[304,189,236,102][i],[3,3,5,2.3][i],'fill="#59978e" stroke="none"')));
+}
+function hills(){
+  let s=circle(279,36,24,'fill="#deb577" stroke="none" opacity=".9"');
+  const ridges=[
+    [[0,69],[47,42],[67,49],[100,31],[121,38],[165,15],[180,26],[194,25],[242,51],[277,37],[309,48],[349,28],[400,43]],
+    [[0,48],[48,54],[77,46],[125,69],[147,53],[205,37],[229,41],[259,57],[314,60],[400,39]],
+    [[0,60],[53,75],[110,67],[160,82],[206,70],[258,76],[325,53],[371,63],[400,54]],
+    [[0,74],[85,96],[155,84],[211,90],[284,69],[338,72],[400,49]]];
+  ridges.forEach((pts,i)=>{
+    let d='M0 '+pts[0][1];
+    for(let j=1;j<pts.length;j++){
+      const [x,y]=pts[j], [ox,oy]=pts[j-1];
+      const n=Math.ceil((x-ox)/2);
+      for(let k=1;k<=n;k++){
+        let a=k/n,xx=ox+a*(x-ox),yy=oy+a*(y-oy)+(Math.sin(xx*.6)+Math.cos(xx*.28)+Math.sin(xx*3.6))*(1.25-i*.23);
+        d+='L'+xx.toFixed(1)+' '+yy.toFixed(1);
+      }
+    }
+    s+=path(d+'V114H0Z','fill="var(--tint)" stroke="none"')+path(d+'V114H0Z','fill="currentColor" stroke="none" opacity="'+(.15+.13*i)+'"');
+    s+=repeat(12,k=>path(d,'transform="translate(0 '+(k*2.6)+')" stroke-width=".6" opacity="'+(.4-k*.028)+'"'));
+  });
+  for (let i=0;i<97;i++){
+    const x=(i*43.7)%405, y=114+8*Math.sin(x/83)-.053*x, h=7+8*(1+Math.sin(i*3.23))+8*(1+Math.cos(x/41));
+    s+=path('M'+x+' '+(y-h)+'l-3 '+h*.55+'h1.6l-4 '+h*.47+'h11l-4 '+(-h*.47)+'h1.4z','fill="var(--tone)" stroke="none" opacity=".68"')
+  }
+  return s+path('M0 109 Q120 120 220 103 T400 84 V115H0Z','fill="var(--tone)" stroke="none" opacity=".73"');
+}
+function book(){
+  const half=path('M200 101 Q143 73 61 90 L60 82 Q140 63 200 96','fill="currentColor" stroke-width="1.8"')+
+  repeat(12,i=>path('M200 96 Q'+(130+i*2)+' '+(65-i*5.8)+' '+(65+i*5.6)+' '+(79-i*5.8)+' L'+(69+i*5.6)+' '+(82-i*5.8)+' Q145 '+(68-i*5)+' 200 98','stroke-width="1" fill="var(--tint)"'))+
+  repeat(6,i=>path('M200 93 Q171 '+(19+i*5)+' '+(137+i*5)+' '+(15+i*.8)+' Q185 '+(30+i*2)+' 200 93','stroke-width=".9" opacity=".9"'));
+  return repeat(23,i=>path('M200 15V'+(i%3?4:0),'transform="rotate('+(-83+i*7.55)+' 200 93)" stroke-width="1" opacity=".7"'))+
+  path('M0 94 Q107 76 200 101 Q310 78 400 94 M0 99 Q136 83 200 104 Q294 85 400 98','opacity=".45"')+
+  half+'<g transform="translate(400 0) scale(-1 1)">'+half+'</g>'+circle(200,35,4,fill)+circle(200,52,2,fill);
+}
+function network(){
+  const points=[[-10,63],[30,83],[63,43],[86,92],[108,62],[145,26],[173,77],[205,95],[223,39],[256,67],[291,16],[324,53],[355,85],[382,34],[420,71],[40,110],[141,124],[233,119],[305,103],[343,10],[181,5],[276,86],[9,29]];
+  let s=repeat(13,i=>path('M-10 '+(84+i*3)+' C110 '+(14+i*1.2)+' 178 '+(183-i*6.5)+' 410 '+(12+i*6),'opacity=".34" stroke-width=".7"'));
+  points.forEach(([x,y],i)=>points.slice(i+1).forEach(([a,b])=>{if(Math.hypot(a-x,b-y)<93)s+=path('M'+x+' '+y+'L'+a+' '+b,'opacity=".6" stroke-width=".9"')}));
+  points.forEach(([x,y],i)=>{let r=[2.7,4,6,3.6,8,5][i%6];s+=circle(x,y,r+1.5,'fill="var(--tint)" stroke="none"')+circle(x,y,r,i%3===0?'fill="var(--tint)" stroke-width="1.5"':fill)});
+  return s;
+}
+for(const card of document.querySelectorAll('.card,.banner')){
+  const art=card.classList.contains('envejecimiento')?hills():card.classList.contains('formacion')?book():network();
+  card.insertAdjacentHTML('beforeend',svg('0 0 400 110',art,'art'));
+  if(card.classList.contains('card'))card.insertAdjacentHTML('beforeend',svg('0 0 24 24',path('M5 12h14m-6-6 6 6-6 6','stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"'),'arrow'));
+}
+
+// Las líneas vacías mantienen la vista de ejemplo. Las fichas aportan su propio contenido.
+const sections=[
+  ['resena','Reseña','Sin investigaciones por ahora','Aquí aparecerán la pregunta de investigación, los objetivos y una breve descripción del estudio.','M5 3h10l4 4v14H5z M14 3v5h5 M8 12h8M8 16h5'],
+  ['articulo','Artículo','Sin artículos vinculados','Cada publicación tendrá un enlace a la revista o a su DOI.','M10 6H4v14h14v-6 M13 3h8v8M21 3 10 14'],
+  ['graficos','Gráficos','Sin gráficos disponibles','Los gráficos interactivos permitirán explorar los resultados del estudio y consultar su metodología.','M3 3v18h18 M8 16v-4m5 4V6m5 10V9'],
+  ['datos','Datos','Sin datos para descargar','Aquí se podrán consultar las fuentes originales y descargar los datos agregados autorizados, junto con su diccionario de variables.','M12 3v12 M6 10l6 6 6-6 M4 15v6h16v-6'],
+  ['anexos','Material anexo','Sin material anexo','Esta sección reunirá instrumentos de recolección de datos, protocolos y otros recursos con permiso de difusión.','M9 13l7-7a2 2 0 1 1 3 3L9 19a4 4 0 0 1-6-6L13 3a5 5 0 0 1 7 0']
+];
+const tablist=document.querySelector('.tabs');
+if(tablist){
+  // Una revisión puede dedicar la tercera pestaña a un mapa de instrumentos.
+  if(document.querySelector('template[data-section="instrumentos"]')){
+    sections[2][0]='instrumentos';
+    sections[2][1]='Instrumentos';
+  }
+  const panels=document.querySelector('.panels');
+  function activate(index,focus=false){
+    Array.from(tablist.children).forEach((tab,i)=>{
+      const selected=i===index;
+      tab.setAttribute('aria-selected',String(selected));
+      tab.tabIndex=selected?0:-1;
+      panels.children[i].hidden=!selected;
+      if(selected && focus)tab.focus();
+    });
+  }
+  sections.forEach(([id,label,title,description,icon],i)=>{
+    const tab=document.createElement('button');
+    tab.id='tab-'+id;
+    tab.setAttribute('role','tab');
+    tab.setAttribute('aria-controls','panel-'+id);
+    const content=document.querySelector('template[data-section="'+id+'"]');
+    tab.textContent=content?.dataset.label || label;
+    function navigate(n,focus=false){
+      activate(n,focus);
+      if(tablist.hasAttribute('data-study')) history.replaceState(null,'','#'+sections[n][0]);
+    }
+    tab.onclick=()=>navigate(i);
+    tab.onkeydown=e=>{
+      const n=sections.length;
+      const dest={ArrowRight:(i+1)%n,ArrowLeft:(i+n-1)%n,Home:0,End:n-1}[e.key];
+      if(dest!==undefined){e.preventDefault();navigate(dest,true)}
+    };
+    tablist.append(tab);
+    const panel=document.createElement('div');
+    panel.id='panel-'+id;
+    panel.tabIndex=0;
+    panel.setAttribute('role','tabpanel');
+    panel.setAttribute('aria-labelledby',tab.id);
+    panel.innerHTML=svg('0 0 24 24',path(icon,'stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"'))+'<h3>'+title+'</h3><p>'+description+'</p>';
+    if(content)panel.replaceChildren(content.content.cloneNode(true));
+    panels.append(panel);
+  });
+  const fromHash=()=>activate(Math.max(0,sections.findIndex(s=>'#'+s[0]===location.hash)));
+  fromHash();
+  if(tablist.hasAttribute('data-study')){
+    window.addEventListener('hashchange',fromHash);
+    panels.addEventListener('click',e=>{
+      const button=e.target.closest('[data-open-tab]');
+      if(!button)return;
+      const target=document.getElementById('tab-'+button.dataset.openTab);
+      target.click();
+      target.focus({preventScroll:true});
+      tablist.scrollIntoView({block:'start'});
+    });
+  }
+}
+</script>
+<script>(() => {
+  'use strict';
+  const root=document.querySelector('.pain');
+  const rehab='https://www.sralab.org/rehabilitation-measures/';
+  const topics={
+    intensidad:'¿Cuánto duele? La persona puede marcar un punto en una línea o elegir un número.',
+    funcion:'¿Qué cuesta hacer? El contexto permite distinguir las limitaciones por artrosis de las relacionadas con dolor lumbar.',
+    observacion:'¿Qué cambia cuando la persona se mueve o recibe ayuda? Primero se intenta conocer su relato, con los apoyos que necesite.',
+    zonas:'¿Dónde duele y con qué frecuencia? Registrar cada región permite distinguir patrones que una sola cifra puede ocultar.'
+  };
+  // La última columna conserva las categorías de frecuencia de la tabla 1.
+  const items=[
+    {key:'eva',topic:'intensidad',short:'EVA',name:'Escala visual análoga',count:'26',
+      measure:'Intensidad en una línea',context:'Artrosis, dolor lumbar, postoperatorio y cáncer',
+      how:'La persona marca sobre una línea continua, habitualmente de 10 cm, el punto que representa su dolor. Se mide la distancia desde el extremo sin dolor.',
+      limit:'Marcar la línea puede resultar difícil si hay problemas de visión, de comprensión o de precisión con la mano.',
+      sources:[['British Pain Society, sección 5.2','https://www.britishpainsociety.org/static/uploads/resources/files/Outcome_Measures_January_2019.pdf#page=9']]},
+    {key:'nrs',topic:'intensidad',short:'NRS',name:'Escala numérica',count:'Variable',
+      measure:'Intensidad en números',context:'Dolor postoperatorio y cirugía ortopédica',
+      how:'La persona elige un número, habitualmente entre 0 y 10. Puede decirlo en voz alta. En el postoperatorio, por ejemplo, se puede preguntar por el dolor al ponerse de pie.',
+      limit:'Para comparar dos momentos conviene mantener la misma pregunta. El dolor en reposo puede diferir del dolor al caminar.',
+      sources:[['RehabMeasures, escala numérica',rehab+'numeric-pain-rating-scale']]},
+    {key:'womac',topic:'funcion',short:'WOMAC',name:'Índice de artrosis de Western Ontario y McMaster',count:'15',
+      measure:'Dolor, rigidez y función',context:'Artrosis de rodilla o cadera',
+      how:'La persona describe el dolor, la rigidez y la dificultad para hacer actividades como levantarse de una silla, caminar o subir escaleras.',
+      limit:'En la artrosis de cadera o rodilla, una mejoría del dolor puede coexistir con dificultades para moverse. Conviene mirar cada dimensión por separado.',
+      sources:[['RehabMeasures, WOMAC',rehab+'western-ontario-and-mcmaster-universities-osteoarthritis-index']]},
+    {key:'odi',topic:'funcion',short:'ODI',name:'Índice de discapacidad de Oswestry',count:'10',
+      measure:'Discapacidad asociada al dolor lumbar',context:'Dolor lumbar, estenosis y cirugía de columna',
+      how:'La persona indica hasta qué punto el dolor lumbar interfiere con el cuidado personal, al caminar, al estar sentada o al dormir, entre otras actividades.',
+      limit:'Dos personas con igual intensidad de dolor lumbar pueden tener dificultades distintas. Las respuestas ayudan a identificar qué actividades se ven afectadas.',
+      sources:[['RehabMeasures, Oswestry',rehab+'oswestry-disability-index']]},
+    {key:'painad',topic:'observacion',short:'PAINAD',name:'Evaluación del dolor en demencia avanzada',count:'Baja frecuencia',
+      measure:'Cinco aspectos de la conducta',context:'Demencia avanzada y cuidados residenciales',
+      how:'Cuando la persona tiene dificultades para expresar el dolor, se observan la respiración, las vocalizaciones, la expresión facial, el lenguaje corporal y la respuesta al consuelo.',
+      limit:'Una mueca o un quejido pueden tener varias causas. El puntaje describe conductas y no equivale a la intensidad que la persona indicaría en la escala numérica.',
+      sources:[['OMS, dominios de PAINAD','https://www.ncbi.nlm.nih.gov/books/NBK537489/table/appannex1.tab2/'],['NICE, demencia','https://www.nice.org.uk/guidance/ng97/resources/dementia-assessment-managementand-support-for-people-living-with-dementia-and-their-carers-pdf-1837760199109#page=30']]},
+    {key:'pacslac',topic:'observacion',short:'PACSLAC / PACSLAC-D',name:'Lista de conductas en personas mayores con comunicación limitada',count:'Baja frecuencia',
+      measure:'Señales conductuales de posible dolor',context:'Demencia y afasia tras un accidente cerebrovascular',
+      how:'La lista original se desarrolló para personas con demencia grave. La versión neerlandesa (D) reúne señales del rostro y la voz, gestos de defensa y cambios sociales o del ánimo.',
+      limit:'En un estudio con personas con afasia tras un accidente cerebrovascular, la versión D resultó más informativa durante actividades cotidianas y kinesioterapia que en reposo.',
+      sources:[['Estudio original','https://pubmed.ncbi.nlm.nih.gov/14999652/'],['Versión D','https://geriatricpain.org/sites/geriatricpain.org/files/2023-06/PACSLAC-D_Fianl%20with%20logo.pdf#page=1'],['Estudio en afasia','https://pubmed.ncbi.nlm.nih.gov/37100703/']]},
+    {key:'tpi',topic:'zonas',short:'TPI',name:'Índice de dolor total · Total Pain Index',count:'1',
+      measure:'Distribución, frecuencia e intensidad',context:'Dolor crónico general',
+      how:'En el estudio de Ezzati y colaboradores, las personas recordaron en qué zonas habían sentido dolor en los tres meses previos. Para cada región afectada describieron su frecuencia y la intensidad del peor episodio.',
+      limit:'Distinguir una molestia ocasional en las manos de un dolor frecuente en la espalda ayuda a describir el patrón. El recuerdo de varios meses puede ser difícil y la suma oculta diferencias entre zonas.',
+      sources:[['Ezzati y cols., sección 4.2','https://pmc.ncbi.nlm.nih.gov/articles/PMC4111097/']]}
+  ];
+
+  const icons={
+    chair:'M5 3v12h16M7 15v7m12-7v7M5 11h14v4',
+    walk:'M15 3a2 2 0 1 1-4 0 2 2 0 0 1 4 0M5 13l2-5 5-2 4 5 5 1m-9-6-2 8 5 3 1 6M10 14l-3 6-4 2',
+    stairs:'M1 21h7v-6h7V9h7V3M2 12l9-9H5m6 0v6',
+    bed:'M2 5v16M2 16h20v5M3 10h5v3H3m7 0V8h7q5 0 5 5z',
+    breath:'M2 8h12a3 3 0 1 0-3-3M2 12h17a3 3 0 1 1-3 3M3 16h6a3 3 0 1 1-3 3',
+    voice:'M2 10v4m5-9v14m5-17v20m5-16v12m5-8v4',
+    face:'M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0M6 8l4 2m4 0 4-2M8 17q4-5 8 0',
+    care:'M12 21C-9 6 7-2 12 7 17-2 33 6 12 21Z',
+    protect:'M12 2 3 6v5q0 7 9 11 9-4 9-11V6ZM8 12h8',
+    mood:'M2 5q0-3 4-3h12q4 0 4 4v9q0 3-4 3h-7l-6 4v-4q-3 0-3-3ZM7 8h10M7 12h6'
+  };
+  const examples={
+    womac:[['chair','Levantarse'],['walk','Caminar'],['stairs','Subir escaleras']],
+    odi:[['chair','Sentarse'],['walk','Caminar'],['bed','Dormir']],
+    painad:[['breath','Respiración'],['voice','Voz'],['face','Rostro'],['walk','Cuerpo'],['care','Consuelo']],
+    pacslac:[['face','Rostro y voz'],['protect','Defensa'],['mood','Ánimo y trato']]
+  };
+  function figure(key){
+    if(key==='eva'||key==='nrs'){
+      const line=key==='eva'?'<div class="continuum"><i></i></div>':
+        '<div class="numbers">'+Array.from({length:11},(_,n)=>'<span>'+n+'</span>').join('')+'</div>';
+      return '<div class="ruler">'+line+'<div class="ends"><span>Sin dolor</span><span>Máximo dolor imaginable</span></div></div>';
+    }
+    if(key==='tpi')return '<div class="regions"><span>Espalda</span><b>Frecuente</b><span>Manos</span><b>Ocasional</b></div><small>Ejemplo ficticio · Últimos tres meses</small>';
+    return '<div class="signals">'+examples[key].map(([id,label])=>
+      '<span><svg viewBox="0 0 24 24" focusable="false"><path d="'+icons[id]+'"/></svg>'+label+'</span>').join('')+'</div>';
+  }
+  function card(item){
+    const links=item.sources.map(([title,url])=>'<a href="'+url+'" target="_blank" rel="noopener">'+title+'&nbsp;↗</a>').join('');
+    return `<article class="instrument">
+      <div class="plate" aria-hidden="true">${figure(item.key)}</div>
+      <div class="icopy"><h3>${item.short}</h3><div class="iname">${item.name}</div>
+      <p>${item.how}</p><p><strong>Para interpretar.</strong> ${item.limit}</p>
+      <p class="eq-source">${links}</p></div></article>`;
+  }
+  const buttons=root.querySelectorAll('[data-topic]');
+  function show(topic){
+    for(const b of buttons)b.setAttribute('aria-pressed',String(b.dataset.topic===topic));
+    root.querySelector('.readout').textContent=topics[topic];
+    root.querySelector('.pair').innerHTML=items.filter(i=>i.topic===topic).map(card).join('');
+  }
+  for(const b of buttons)b.onclick=()=>show(b.dataset.topic);
+  root.querySelector('#pain-rows').innerHTML=items.map(i=>
+    `<tr><th scope="row"><button class="inline" data-open-tab="instrumentos" data-show="${i.topic}">${i.short} →</button></th><td>${i.measure}</td><td>${i.context}</td><td>${i.count}</td></tr>`
+  ).join('')+'<tr><th scope="row">Escalas sin especificar</th><td>Sin detalle</td><td>Dolor hospitalario general</td><td>1</td></tr>';
+  root.addEventListener('click',e=>{
+    const link=e.target.closest('[data-show]');
+    if(link)show(link.dataset.show);
+  });
+  show('intensidad');
+})();
+</script>
+</body>
+</html>
