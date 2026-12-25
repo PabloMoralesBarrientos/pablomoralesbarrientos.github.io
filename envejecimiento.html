@@ -159,6 +159,7 @@ nav>a[aria-current]:after,summary.active:after{display:none}nav>a[aria-current]{
 <style type="text/css">.eq-entry,.eq-links,.eq-tools,.eq-flow,.eq-arms>div,.eq-endpoint,.eq-bar,#legend,.eq-axis,.eq-change{display:flex;align-items:center}
 .eq-entry{gap:32px;justify-content:space-between;border-block:1px solid var(--rule);padding:32px 0}
 .eq-entry+.eq-entry{border-top:0}
+.research+.research{margin-top:42px}
 .eq-kicker,.eq-endpoint small,.eq-steps li:before{font-size:12px;text-transform:uppercase;letter-spacing:.12em;font-weight:650;color:#864323}
 .eq-entry h3{font-size:clamp(26px,3vw,34px);margin:9px 0}
 .eq-entry h3 a:hover{color:var(--accent)}
@@ -327,6 +328,20 @@ nav>a[aria-current]:after,summary.active:after{display:none}nav>a[aria-current]{
       </div>
     </article>
   </section>
+  <section class="research">
+    <h2>Apoyo a la docencia</h2>
+    <article class="eq-entry">
+      <div>
+        <div class="eq-kicker">Capítulo II · Ediciones UCM · 2023</div>
+        <h3><a href="persona-mayor.html">Evaluación integral de la persona mayor</a></h3>
+        <p>Al terminar de trabajar en el huerto, ¿por qué cuesta volver a ponerse de pie? Una pauta para relacionar los hallazgos con una actividad cotidiana.</p>
+      </div>
+      <div class="eq-links">
+        <a class="eq-cta" href="persona-mayor.html">Ver capítulo →</a>
+        <a class="action" href="persona-mayor.html#pauta">Abrir pauta de trabajo →</a>
+      </div>
+    </article>
+  </section>
 </div>
 </main>
 <footer><div class="wrap foot"><span>Pablo Morales Barrientos</span><span>Talca, Chile</span></div></footer>
@@ -425,6 +440,10 @@ const sections=[
 ];
 const tablist=document.querySelector('.tabs');
 if(tablist){
+  if(tablist.hasAttribute('data-guide')){
+    sections.splice(0,sections.length,...Array.from(document.querySelectorAll('template[data-section]'),
+      t=>[t.dataset.section,t.dataset.label]));
+  }
   // Una revisión puede dedicar la tercera pestaña a un mapa de instrumentos.
   if(document.querySelector('template[data-section="instrumentos"]')){
     sections[2][0]='instrumentos';
@@ -463,8 +482,8 @@ if(tablist){
     panel.tabIndex=0;
     panel.setAttribute('role','tabpanel');
     panel.setAttribute('aria-labelledby',tab.id);
-    panel.innerHTML=svg('0 0 24 24',path(icon,'stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"'))+'<h3>'+title+'</h3><p>'+description+'</p>';
     if(content)panel.replaceChildren(content.content.cloneNode(true));
+    else panel.innerHTML=svg('0 0 24 24',path(icon,'stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"'))+'<h3>'+title+'</h3><p>'+description+'</p>';
     panels.append(panel);
   });
   const fromHash=()=>activate(Math.max(0,sections.findIndex(s=>'#'+s[0]===location.hash)));

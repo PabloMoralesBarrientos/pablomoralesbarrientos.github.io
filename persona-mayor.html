@@ -1,0 +1,687 @@
+<!DOCTYPE html>
+<html lang="es-CL">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="index,follow">
+<meta name="referrer" content="no-referrer">
+<title>La persona mayor · Evaluación integral de la persona mayor · Pablo Morales Barrientos</title>
+<style type="text/css">*{box-sizing:border-box}
+:root{--paper:#faf9f5;--ink:#192f41;--accent:#12645e;--soft:#50616b;--rule:#dedfd8;--type:Georgia,'Times New Roman',serif;--ease:.2s ease}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.62 'Segoe UI',system-ui,sans-serif;min-height:100vh;display:flex;flex-direction:column}
+main{flex:1}
+a{color:inherit;text-decoration:none}
+button,summary{color:inherit;font:inherit;cursor:pointer}
+button{border:0;background:none}
+a:focus-visible,summary:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:3px solid #b96328;outline-offset:4px}
+.wrap{width:min(86%,1160px);margin-inline:auto}
+.skip{position:absolute;left:2rem;top:-15rem;background:white;padding:12px;z-index:99}
+.skip:focus{top:0}
+header{position:relative;z-index:5;border-bottom:1px solid var(--rule)}
+.head,.foot,.profiles,nav,summary,.profiles a,.label,.tabs{display:flex;align-items:center}
+.head,.foot{justify-content:space-between}
+.head{height:80px}
+.logo{font:600 32px/1 var(--type);letter-spacing:-2.5px}
+.logo span{color:var(--accent);margin-left:2px}
+#menu{display:none}
+nav{gap:clamp(24px,3vw,46px);font-size:15px;font-weight:500}
+nav>a,summary{padding:10px 0;position:relative;transition:color var(--ease)}
+nav a:hover,summary:hover,nav [aria-current],summary.active{color:var(--accent)}
+nav>a[aria-current]:after,summary.active:after{content:'';position:absolute;bottom:1px;left:0;right:0;height:2px;background:var(--accent)}
+summary{gap:8px;list-style:none}
+summary::-webkit-details-marker{display:none}
+details{position:relative}
+details[open] summary svg{transform:rotate(180deg)}
+.dropdown{position:absolute;top:calc(100% + 9px);right:-24px;width:335px;background:#fffefa;padding:8px;border:1px solid var(--rule);border-radius:12px;box-shadow:0 12px 36px #152f4114}
+.dropdown a{display:block;line-height:1.45;padding:11px 16px;border-radius:7px}
+.dropdown a:hover,.dropdown a[aria-current]{background:#eaf2ef}
+h1,h2,h3,p{margin:0}
+h1,h2,h3{font:400 1em/1.12 var(--type);text-wrap:balance}
+h1{font-size:clamp(42px,4.52vw,63px);letter-spacing:-.042em}
+h2{font-size:clamp(30px,2.8vw,40px);letter-spacing:-.04em}
+h3{font-size:26px;letter-spacing:-.025em}
+.hero{overflow:hidden;position:relative}
+.intro{display:grid;grid-template-columns:62% 38%;align-items:center;padding:clamp(46px,4.6vw,72px) 0}
+.label{color:var(--accent);font-size:12px;font-weight:650;letter-spacing:.175em;text-transform:uppercase;gap:13px;line-height:1.5}
+.label:before{content:'';width:33px;height:2px;background:var(--accent)}
+.bio{position:relative;z-index:1}
+.bio h1{margin:15px 0 22px}
+p{color:#3f5260;max-width:62ch}
+.bio p{max-width:min(95%,620px);font-size:clamp(16px,1.23vw,18px);line-height:1.65}
+p+p{margin-top:10px}
+.profiles{flex-wrap:wrap;gap:12px;margin-top:26px}
+.profiles a{gap:9px;font-size:14px;font-weight:550;border:1px solid #d4d9d5;padding:9px 15px;border-radius:24px;background:#fffefa;transition:all var(--ease)}
+.profiles a:hover{border-color:var(--accent);transform:translateY(-2px)}
+.profiles svg{width:18px;height:18px}
+.profiles a:after{content:'↗';color:#5f7074;font:16px Arial,sans-serif;margin-left:3px}
+.portrait{position:relative;display:grid;place-items:center;isolation:isolate;padding-left:9%}
+.photo{width:clamp(235px,23.2vw,310px);aspect-ratio:1;border-radius:50%;position:relative;background:#e5e0d6;box-shadow:0 0 0 9px var(--paper)}
+.photo img{width:100%;height:100%;border-radius:inherit;object-fit:cover;object-position:50% 6%;display:block}
+.photo:after{content:'';position:absolute;inset:-20px;border:1px solid #417d7666;border-radius:50%}
+.photo:before{content:'';position:absolute;width:11px;height:11px;border-radius:50%;background:#177b70;top:6%;right:15%;box-shadow:0 0 0 5px var(--paper);z-index:1}
+.contours{position:absolute;inset:-36% -63% -32% -14%;z-index:-1;mask-image:linear-gradient(90deg,transparent,#000 25%)}
+.contours svg{width:100%;height:100%}
+.lines{border-top:1px solid var(--rule);padding:38px 0 64px}
+.lines h2{margin-bottom:25px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.envejecimiento{--tint:#e1eeea;--tone:#245e55;--line:#3f8378}
+.formacion{--tint:#e5edf6;--tone:#264d75;--line:#527ba4}
+.otras{--tint:#f6eadf;--tone:#804528;--line:#b86c42}
+.ciencia{--tint:#dfefeb;--tone:#225850;--line:#3f8378}
+.card,.banner{border-radius:16px;background:var(--tint);color:var(--tone);position:relative;overflow:hidden;isolation:isolate}
+.card{display:flex;align-items:start;justify-content:space-between;min-height:clamp(215px,17.5vw,246px);padding:26px;gap:12px;transition:transform var(--ease),box-shadow var(--ease)}
+.card span{font:400 clamp(22px,1.95vw,28px)/1.17 var(--type);letter-spacing:-.028em;max-width:19ch}
+.card .arrow{flex:none;width:38px;height:38px;border-radius:50%;background:#ffffffb5;padding:9px;transition:background var(--ease),color var(--ease)}
+.card:hover{transform:translateY(-4px);box-shadow:0 10px 20px #192f410c}
+.card:hover .arrow{color:white;background:var(--tone)}
+.art{width:100%;position:absolute;bottom:0;left:0;height:49%;color:var(--line);z-index:-1;pointer-events:none}
+.foot{padding:22px 0 26px;border-top:1px solid var(--rule);font-size:14px;color:var(--soft)}
+.inner{padding:30px 0 70px}
+.back,.action,.archive a{font-size:15px;color:var(--accent);font-weight:600}
+.back:hover,.action:hover,.archive a:hover{text-decoration:underline;text-underline-offset:4px}
+.banner{margin:24px auto 42px;padding:clamp(30px,4vw,62px)}
+.banner h1{font-size:clamp(35px,4vw,58px);max-width:68%;margin-top:14px}
+.banner .label{color:var(--tone)}
+.banner .label:before{background:currentColor}
+.banner .art{width:52%;height:min(74%,15vw);left:auto;right:-3%;mask-image:linear-gradient(90deg,transparent,#000 46%)}
+.research h2{margin-bottom:21px}
+.tabs{border-bottom:1px solid #ced8d6;gap:clamp(15px,3vw,36px);flex-wrap:wrap}
+.tabs button{padding:10px 0 14px;font-size:16px;font-weight:550;margin-bottom:-1px;border-bottom:3px solid transparent}
+.tabs [aria-selected=true],.tabs button:hover{border-color:var(--accent);color:var(--accent)}
+.panels [role=tabpanel]{padding:45px 10px;text-align:center}
+.panels p{margin:10px auto 0;font-size:16px}
+.panels svg{color:var(--accent);width:33px;height:33px;margin-bottom:13px}
+.open{display:grid;grid-template-columns:1fr 1fr;gap:8%;padding:6px 0}
+.open h2{font-size:32px;margin-bottom:16px}
+.open a{display:inline-block;margin:14px 0 20px;text-decoration:underline;text-underline-offset:4px}
+@media(max-width:1050px){
+.card{padding:21px;gap:5px;min-height:224px}
+.card .arrow{width:31px;height:31px;padding:7px}
+.wrap{width:89%}.bio h1{font-size:4.8vw}.card span{font-size:22px}.profiles a{padding:8px 13px}
+}
+@media(max-width:840px){
+.wrap{width:90%}.head{height:70px}
+.intro{grid-template-columns:65% 35%}
+.bio p{max-width:98%}.photo{width:23vw}.bio h1{font-size:5.15vw}
+.card{padding:18px;min-height:220px}.cards{gap:14px}.card span{font-size:20px;hyphens:auto}
+.art{height:42%}.profiles{gap:8px}.profiles a{font-size:13px;gap:7px;padding:9px 11px}
+}
+@media(max-width:730px){
+.wrap{width:89%}.head{height:66px}.logo{font-size:28px}
+#menu{display:grid;place-items:center;width:44px;height:44px;margin-right:-8px}
+nav{display:none;position:absolute;top:100%;left:0;width:100%;background:var(--paper);border-block:1px solid var(--rule);padding:12px 5.5% 20px;box-shadow:0 15px 22px #16283012}
+nav.shown,nav>a{display:block}.dropdown{position:static;width:100%;box-shadow:none;margin:6px 0}.dropdown a{font-size:14px}
+nav>a[aria-current]:after,summary.active:after{display:none}nav>a[aria-current]{font-weight:700}
+.intro{display:flex;flex-direction:column-reverse;gap:39px;text-align:center;padding:40px 0 34px}
+.portrait{padding-left:0;width:100%}.photo{width:clamp(152px,35vw,195px);box-shadow:0 0 0 6px var(--paper)}.photo:after{inset:-13px}.photo:before{width:8px;height:8px}
+.contours{inset:-25% -28%;mask-image:linear-gradient(0deg,transparent,#000 19%,#000 84%,transparent)}
+.bio h1{font-size:clamp(36px,8.8vw,48px);margin:13px 0 17px}
+.bio .label,.profiles{justify-content:center}.label{font-size:10.5px;letter-spacing:.14em}.bio .label:before{display:none}
+.bio p{font-size:16px;line-height:1.55;max-width:520px;margin-inline:auto}
+.profiles{margin-top:20px;gap:7px}.profiles a{padding:9px 11px;gap:6px}.profiles a:after{display:none}
+.profiles svg{width:16px;height:16px}.lines{padding:30px 0 40px}.lines h2{margin-bottom:19px}
+.cards,.open{grid-template-columns:1fr;gap:16px}.card{padding:23px;min-height:193px}
+.card span{font-size:25px;max-width:19ch}.card .arrow{width:36px;height:36px}
+.foot{font-size:12px}.banner{padding:25px 21px 108px;margin:18px 0 30px}
+.banner h1{max-width:100%;font-size:clamp(32px,7vw,40px);text-wrap:initial}.banner .art{width:100%;height:100px;mask-image:none;right:0}
+.tabs{gap:3px 17px}.tabs button{font-size:15px;padding:9px 0}.open h2{font-size:28px}.open p{font-size:16px}
+.inner{padding:20px 0 38px}.panels [role=tabpanel]{padding:30px 4px}.research h2{margin-bottom:12px}
+}
+@media(max-width:370px){.profiles a{font-size:12px;padding:9px 7px}.profiles{gap:5px}.card span{font-size:22px}.card{min-height:185px}.label{letter-spacing:.08em}.foot{font-size:11px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+@media(min-width:1051px) and (max-height:880px){
+.head{height:70px}
+.intro{padding:38px 0}
+.bio h1{margin:11px 0 16px}
+.bio p{max-width:96%;font-size:17px;line-height:1.55}
+.profiles{margin-top:21px}
+.photo{width:min(21vw,274px)}
+.lines{padding:27px 0 38px}
+.lines h2{margin-bottom:20px;font-size:35px}
+.card{min-height:205px;padding:22px}
+.card span{font-size:clamp(21px,1.95vw,26px)}
+.card .art{height:46%}
+}
+@media(min-width:731px) and (max-width:1050px){
+.card span{hyphens:auto;overflow-wrap:anywhere}
+.card .art{height:39%}
+}
+@media(max-width:730px){
+.bio h1{letter-spacing:-.04em}
+.card span{overflow-wrap:anywhere}
+.banner h1{hyphens:auto;overflow-wrap:anywhere}
+}
+@media(max-width:420px){
+.card span{font-size:22px}
+.card{padding:18px}
+}</style>
+<style type="text/css">.eq-entry,.eq-links,.eq-tools,.eq-flow,.eq-arms>div,.eq-endpoint,.eq-bar,#legend,.eq-axis,.eq-change{display:flex;align-items:center}
+.eq-entry{gap:32px;justify-content:space-between;border-block:1px solid var(--rule);padding:32px 0}
+.eq-entry+.eq-entry{border-top:0}
+.research+.research{margin-top:42px}
+.eq-kicker,.eq-endpoint small,.eq-steps li:before{font-size:12px;text-transform:uppercase;letter-spacing:.12em;font-weight:650;color:#864323}
+.eq-entry h3{font-size:clamp(26px,3vw,34px);margin:9px 0}
+.eq-entry h3 a:hover{color:var(--accent)}
+.eq-entry p{font-size:16px;max-width:68ch}
+.eq-links{gap:18px;flex-wrap:wrap;margin-top:24px}
+.eq-entry .eq-links{flex-direction:column;flex:none;margin:0;gap:9px}
+.eq-cta{display:inline-block;background:var(--accent);padding:11px 20px;border-radius:30px;color:white;font-size:15px;font-weight:600}
+.eq-cta:hover{background:var(--ink)}
+.eq-top{margin:27px 0 24px;border-left:3px solid #b9683d;padding-left:24px}
+.eq-top h1{font-size:clamp(36px,4.1vw,52px);margin:8px 0 9px;letter-spacing:-.038em}
+.eq-top p{font-size:16px;max-width:none}
+.eq .tabs{scroll-margin-top:10px}
+.eq .panels [role=tabpanel]{padding:32px 0 0;text-align:left}
+.eq .panels p{margin:12px 0 0;line-height:1.65;max-width:85ch}
+.eq h2{font-size:clamp(28px,2.6vw,35px);letter-spacing:-.035em}
+.eq h3{font-size:25px;line-height:1.23}
+.eq .eq-kicker+h2,.eq .eq-kicker+h3{margin-top:13px}
+.eq p+h3,.eq .eq-limit,.eq .eq-design{margin-top:32px}
+.eq-grid,.eq-results{display:grid;grid-template-columns:1.4fr 1fr;gap:5%;align-items:start}
+.eq-note{background:#eaf1ee;padding:26px 28px;border-radius:13px}
+.eq button.action{padding:0;margin-top:15px;text-align:left}
+.eq-design,.eq-limit{border-top:1px solid var(--rule);padding-top:27px}
+.eq .panels .eq-source{font-size:14px;color:var(--soft);max-width:100%;margin-top:18px}
+.eq-flow{margin:22px 0 18px;gap:5%;text-align:center;position:relative;isolation:isolate}
+.eq-flow:before{content:'';position:absolute;inset:25% 14%;border:1px solid #96afa8;z-index:-1}
+.eq-endpoint{width:19%;min-height:155px;justify-content:center;flex-direction:column;background:#fffefa;border:1px solid #c5d4d0;border-radius:12px}
+.eq-endpoint strong{font:24px var(--type);margin-top:6px}
+.eq-arms{flex:1;display:grid;gap:14px}
+.eq-arms>div{padding:15px 18px;justify-content:space-between;gap:15px;border-radius:10px;min-height:72px;background:#deeee9;color:var(--accent);font-size:15px}
+.eq-arms>div+div{background:#f8e9df;color:#834425}
+.eq-arms b{padding:0 3px}
+.eq-paper h2{font-size:clamp(27px,2.6vw,34px);line-height:1.19;text-wrap:initial}
+.eq-steps,.eq-route{margin:17px 0 0;padding:0;list-style:none;font-size:16px;counter-reset:paso}
+.eq-steps li,.eq-route li{counter-increment:paso;display:flex;gap:16px;align-items:baseline}
+.eq-steps li{padding:10px 0;border-top:1px solid var(--rule)}
+.eq-steps li:before{content:counter(paso,decimal-leading-zero)}
+.eq-route li{position:relative;padding:6px 0 6px 30px}
+.eq-route li:before{position:absolute;left:0;font-weight:600;color:var(--accent);content:counter(paso)}
+.eq-tools{justify-content:space-between;gap:20px}
+.eq label,.eq select{font:600 15px/1.45 'Segoe UI',system-ui,sans-serif;color:var(--ink)}
+.eq select{cursor:pointer;background:#fffefa;border:1px solid #9bafa9;border-radius:7px;padding:10px;max-width:100%;font-weight:500}
+.eq select:focus-visible{outline:3px solid #b96328}
+.eq-tools select{margin-left:10px}
+.eq-results{margin-top:20px;grid-template-columns:minmax(0,1.75fr) minmax(310px,1fr);gap:24px;align-items:stretch}
+.eq-plot{--one:#12645e;--two:#ae5429;border:1px solid var(--rule);background:#fffefa;border-radius:13px;padding:20px 23px}
+.eq-plot.paired{--one:#738597;--two:#234b75}
+#legend{gap:24px;font-size:14px;font-weight:600;margin-bottom:12px}
+#legend span:before,.eq-change strong:before{content:'';display:inline-block;background:var(--one);width:10px;height:10px;border-radius:50%;margin-right:7px}
+#legend span+span:before,.eq-change+.eq-change strong:before{background:var(--two);border-radius:1px}
+#bars{font-variant-numeric:tabular-nums;--names:154px;--prob:94px}
+.eq-row{display:grid;grid-template-columns:var(--names) 1fr var(--prob);align-items:center;border-top:1px solid #ebedea;font-size:15px;padding:8px 0}
+.eq-row>div{background:linear-gradient(to right,#d9e2df 1px,transparent 1px) 0 0 / 20% 100%;border-right:1px solid #d9e2df}
+.eq-p{text-align:right;font-size:14px}
+.eq-row:nth-child(5){border-top:2px solid #c6d6d3;font-weight:650}
+.eq-bar{gap:6px;font-size:13px;line-height:21px}
+.eq-bar i{display:block;height:11px;flex:none;background:var(--one);border-radius:0 7px 7px 0}
+.eq-bar+.eq-bar i{background:var(--two);border-radius:0}
+.eq-axis{justify-content:space-between;margin:0 var(--prob) 0 var(--names);color:var(--soft);font-size:12px}
+.eq-axis span{width:0;display:grid;justify-content:center}
+.eq .eq-results .eq-source{font-size:13px;line-height:1.45}
+.eq-results .eq-note{padding:19px 23px}
+.eq-note select{display:block;width:100%;margin-top:8px}
+.eq .panels #trend svg{width:100%;height:auto;max-height:178px;display:block;margin:16px auto;fill:var(--soft);font:12px 'Segoe UI',sans-serif}
+#trend{--one:#12645e;--two:#a94c24}
+.eq-change{justify-content:space-between;gap:5px;font-size:14px;font-variant-numeric:tabular-nums;flex-wrap:wrap}
+.eq-change strong{min-width:41%;font-weight:600}
+.eq-change b{min-width:15%;text-align:right}
+.eq .panels #trend p{font-size:14px;line-height:1.52;border-top:1px solid #c3d4ce;padding-top:10px}
+.eq-sr{position:absolute;width:1px;height:1px;clip-path:inset(50%);overflow:hidden}
+.eq-scroll{overflow:auto;margin:18px 0 26px}
+.eq table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;font-size:15px;white-space:nowrap}
+.eq caption{text-align:left;font-weight:600;padding:0 0 9px;font-size:17px}
+.eq th,.eq td{padding:10px 15px;text-align:right;border-bottom:1px solid var(--rule)}
+.eq th{font-weight:550}.eq th:first-child{text-align:left}
+.eq thead{background:#e2eee9;color:#174f47}
+.eq tbody tr:last-child{background:#edece5;font-weight:600}
+.eq tr:hover{background:#f3ebdf}
+@media(max-width:1130px){
+.eq-results{grid-template-columns:minmax(0,1.6fr) minmax(278px,1fr)}
+.eq-results .eq-note,.eq-plot{padding:18px}
+.eq-row{grid-template-columns:1fr auto;padding:8px 0;row-gap:4px}
+.eq-row>div{grid-row:2;grid-column:1/-1}.eq-axis{margin:0}
+.eq-change{font-size:13px}.eq-change strong{min-width:0}
+.eq-arms>div{flex-direction:column;gap:3px}
+}
+@media(max-width:900px){
+.eq-entry,.eq-tools{align-items:start;flex-direction:column;gap:14px}
+.eq-entry .eq-links{flex-direction:row;gap:16px}
+.eq-tools select{display:block;margin:6px 0 0}
+.eq-grid,.eq-results{grid-template-columns:minmax(0,1fr);gap:24px}
+.eq-results .eq-note{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);column-gap:26px;align-content:start;align-items:end}
+#trend{grid-row:1 / 4;grid-column:2}
+.eq-note select{align-self:start}
+.eq-endpoint strong{font-size:19px}
+}
+@media(max-width:670px){
+.eq-top{padding-left:13px;margin:22px 0 15px}.eq-top h1{font-size:32px}
+.eq-kicker,.eq-endpoint small{font-size:10px}.eq-top p{font-size:14px}
+.eq-entry .eq-links{flex-direction:column;align-items:start}
+.eq .panels [role=tabpanel]{padding-top:24px}
+.eq-flow{flex-direction:column;gap:17px}
+.eq-flow:before{inset:12% 25%}
+.eq-endpoint{width:75%;min-height:70px}
+.eq-arms{grid-template-columns:1fr 1fr;gap:8px;width:100%}
+.eq-arms>div{font-size:14px;padding:12px 7px;justify-content:start;gap:10px}
+.eq-results .eq-note{display:block}
+.eq-note,.eq-plot{padding:16px}
+.eq-tools label{width:100%}.eq-tools select{width:100%;font-size:14px}
+.eq-row,.eq-p{font-size:13px}.eq-bar{font-size:12px;gap:3px}
+.eq-scroll{font-size:13px}.eq th,.eq td{padding:9px}
+.eq .panels #trend svg{max-width:340px}
+}
+@media(max-width:390px){.eq-plot{padding:13px}.eq-bar{font-size:11px}.eq-change{font-size:12px}
+.eq-arms{grid-template-columns:1fr}.eq-flow:before{inset:16% 49%}
+}
+</style>
+<style type="text/css">.guide .panels .scene{display:block;width:100%;height:110px;margin:0 auto 15px;color:var(--accent)}
+.guide .eq-grid{grid-template-columns:1.35fr 1fr}
+.guide h2 em{display:block;font-size:.8em;margin-top:.3em}
+.guide .panels p{margin-inline:0}
+.guide .eq-links .action,.guide .guide-credit .action,.guide .tools .action{margin:0}
+.guide-credit,.tools,.choices{display:flex;align-items:center;gap:12px 20px;flex-wrap:wrap}
+.guide-credit{border-top:1px solid var(--rule);margin-top:32px;padding-top:20px;color:var(--soft);font-size:15px;justify-content:space-between}
+.explore{margin:24px 0 30px}
+.choices{align-items:stretch;gap:6px}
+.choices button{flex:1 0 auto;border:1px solid #c6d8d2;border-radius:7px;padding:10px 14px;font-size:16px;font-weight:600;color:var(--accent)}
+.choices small{font-size:12px;letter-spacing:.08em;margin-right:10px}
+.choices button:hover,.explanations{background:#eaf1ee}
+.choices button[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:white}
+.explanations{border-radius:10px;padding:24px 28px;margin-top:10px}
+.guide .explanations p{max-width:95ch}
+.explanations strong{color:#125751;font-weight:600}
+.answer{margin-top:18px;border-block:1px solid var(--rule)}
+.answer summary{color:var(--accent);padding:15px 0;font-size:16px;font-weight:600}
+.answer summary:before{content:'+';font:25px/1 var(--type);width:22px;flex-shrink:0}
+.answer[open] summary:before{content:'−'}
+.answer[open]{padding-bottom:20px}
+.answer summary+p{margin-top:0}
+.tools{border-radius:9px;background:#eaf1ee;padding:14px 18px;margin:20px 0;font-size:15px}
+.tools progress{width:135px;accent-color:var(--accent)}
+.tools [data-print]{margin-left:auto}
+.tools button:disabled{color:var(--soft);cursor:default;text-decoration:none}
+.tasks{list-style:none;padding:0;margin:0;counter-reset:tasks}
+.tasks li{border-bottom:1px solid var(--rule);counter-increment:tasks}
+.tasks label{display:flex;align-items:baseline;gap:16px;cursor:pointer;padding:16px 8px;font-size:16px;color:#3f5260}
+.tasks label:hover{background:#edf2ec}
+.tasks input{width:19px;height:19px;accent-color:var(--accent);flex:none;margin:0;align-self:flex-start;position:relative;top:5px;cursor:pointer}
+.tasks strong{font-size:18px;color:var(--ink);font-weight:600}
+.tasks strong:before{content:counter(tasks,decimal-leading-zero);font-size:12px;letter-spacing:.1em;color:#864323;margin-right:10px}
+.tasks small{color:var(--soft);margin-left:6px;white-space:nowrap}
+@media(max-width:900px){
+.guide .eq-grid{grid-template-columns:1fr}
+.guide .eq-note{padding:20px}
+.guide .panels .scene{height:90px}
+}
+@media(max-width:670px){
+.guide .tabs{display:grid;grid-template-columns:1fr 1fr;gap:0 12px}
+.guide .tabs button{font-size:14px;text-align:left}
+.guide .eq-links{gap:14px}
+.explanations{padding:18px}
+.choices button{font-size:14px;padding:10px}
+.tasks label{padding:15px 0;gap:10px}
+.tasks strong{font-size:16px}
+.tools [data-print]{margin-left:0}
+.tools progress{width:76px}
+}
+@media print{
+@page{size:A4;margin:15mm}
+header,footer,.guide .tabs,.back,.skip,.guide button,.guide .tools,.guide-credit{display:none}
+body{display:block;background:white;font-size:11pt;min-height:auto}
+.guide{width:100%;padding:0}
+.guide .eq-top{margin:0;padding-left:12px}
+.guide .eq-top h1{font-size:20pt;margin:4px 0}
+.guide .panels [role=tabpanel]{padding:15px 0 0}
+.guide h2{font-size:16pt}
+.guide .eq-top p,.guide .panels p,.guide .tasks label{font-size:10pt;line-height:1.4}
+.tasks strong{font-size:11pt}
+.tasks label{gap:10px;padding:10px 0 5px}
+.tasks input{width:14px;height:14px;top:2px}
+.tasks li{break-inside:avoid}
+.tasks li:after{content:'';display:block;height:21px;margin:0 0 21px 24px;border-bottom:1px dotted #9faaa7}
+.guide .panels .eq-source{font-size:9pt}
+.guide .choices button{display:block}
+}
+</style>
+</head>
+<body data-view="envejecimiento">
+<a class="skip" href="#contenido">Ir al contenido</a>
+<header>
+  <div class="wrap head">
+    <a href="index.html" class="logo" aria-label="Pablo Morales Barrientos, inicio">PMB<span>.</span></a>
+    <button id="menu" aria-controls="nav" aria-expanded="false" aria-label="Menú principal"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M2 5h20M2 12h20M2 19h20" /></svg></button>
+    <nav id="nav" aria-label="Principal">
+      <a href="index.html" data-link="inicio">Inicio</a>
+      <details id="lineas-menu">
+        <summary>Líneas de investigación <svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="m3 6 5 5 5-5" /></svg></summary>
+        <div class="dropdown">
+          <a href="envejecimiento.html" data-link="envejecimiento">Envejecimiento y determinantes sociales</a>
+          <a href="formacion.html" data-link="formacion">Formación en profesionales de salud</a>
+          <a href="otras.html" data-link="otras">Otras temáticas</a>
+        </div>
+      </details>
+    </nav>
+  </div>
+</header>
+<main id="contenido">
+<article class="wrap inner eq guide">
+  <a class="back" href="envejecimiento.html">← Envejecimiento y determinantes sociales</a>
+  <div class="eq-top">
+    <div class="eq-kicker">Capítulo II · Ediciones UCM · 2023</div>
+    <h1>La persona mayor</h1>
+    <p>Evaluación integral de la persona mayor · Pablo Morales Barrientos</p>
+  </div>
+  <div class="tabs" data-study data-guide role="tablist" aria-label="Secciones del capítulo"></div>
+  <div class="panels"></div>
+  <noscript>Activa JavaScript para explorar el caso y su pauta. <a href="https://ediciones.ucm.cl/producto/razonamiento-profesional-en-kinesiologia/">Consultar el libro en Ediciones UCM</a></noscript>
+</article>
+
+<template data-section="capitulo" data-label="Capítulo">
+  <div class="eq-grid">
+    <section>
+      <h2>¿Qué necesita para seguir cuidando su huerto?</h2>
+      <p>Una persona de 73 años cuenta que le cuesta ponerse de pie después de trabajar la tierra. Para entender qué le ocurre, el primer paso es preguntarle cómo cuida su huerto y en qué momento necesita ayuda.</p>
+      <p>El capítulo enseña a pasar de ese relato a una evaluación integral. La actividad que la persona quiere mantener orienta qué observar, qué medir y cómo ordenar los hallazgos según su importancia para esa actividad.</p>
+      <div class="eq-links">
+        <button class="eq-cta" data-open-tab="caso">Explorar el caso →</button>
+        <button class="action" data-open-tab="pauta">Abrir pauta de trabajo →</button>
+      </div>
+    </section>
+    <aside class="eq-note">
+      <svg class="scene" viewBox="0 0 320 108" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="224" cy="37" r="30" fill="#f3d9bf" stroke="none"></circle>
+        <path opacity=".45" d="M8 84q45-54 106-22t104-3q41-21 94 19M12 94h296" />
+        <path d="M79 70h167v24H79zM79 70l22-12h122l23 12M89 76v12m146-12v12m-133-7h54m12 5h39" />
+        <g fill="#cce0d0">
+          <path d="M117 67V33m0 20q-25 1-27-22 22 0 27 22Zm0-9q1-24 21-25-1 20-21 25Zm0 16q9-18 25-13-9 17-25 13Z" />
+          <path d="M168 67V22m0 14q-20-5-18-26 19 2 18 26Zm0 11q4-25 24-24-2 22-24 24Zm0 11q-20-3-23-20 18 0 23 20Z" />
+          <path d="M210 67V43m0 18q-19-4-18-19 18 3 18 19Zm0-8q0-19 16-23-1 20-16 23Z" />
+        </g>
+        <path d="M42 94l17-51m0 0q-8-4-5-13l15 5q-3 9-10 8ZM33 94l-2-16 22 7-6 9" />
+      </svg>
+      <div class="eq-kicker">Caso del capítulo · p. 69</div>
+      <h3>Volver a ponerse de pie</h3>
+      <p>Tras 15 minutos agachado, siente fatiga en las piernas. Para levantarse, busca un apoyo y se impulsa con ambos brazos.</p>
+    </aside>
+  </div>
+  <div class="guide-credit">
+    <span>KLG 223 · Riesgo de Disfunción en el Ciclo Vital</span>
+    <button class="action" data-open-tab="libro">Ver el libro y sus anexos →</button>
+  </div>
+</template>
+
+<template data-section="caso" data-label="Caso interactivo">
+  <h2>Volver a ponerse de pie</h2>
+  <p>Explora los tres contextos funcionales. Fíjate en qué aporta la entrevista y qué información se suma al observar la actividad.</p>
+  <div class="explore">
+    <div class="choices" role="group" aria-label="Contextos funcionales">
+      <button aria-pressed="true" aria-controls="stage-0"><small>01</small>General</button>
+      <button aria-pressed="false" aria-controls="stage-1"><small>02</small>Específico</button>
+      <button aria-pressed="false" aria-controls="stage-2"><small>03</small>Crítico</button>
+    </div>
+    <div class="explanations" aria-live="polite">
+      <section id="stage-0">
+        <h3>¿Cómo es su día?</h3>
+        <p>Es un hombre jubilado que se ocupa de su cuidado personal y del aseo de la casa. Entre sus pasatiempos están escuchar música y mantener un huerto.</p>
+        <p><strong>¿Qué le preguntarías para saber qué lugar ocupa el huerto en su rutina?</strong></p>
+      </section>
+      <section id="stage-1" hidden>
+        <h3>¿En qué momento aparece la dificultad?</h3>
+        <p>Puede trabajar la tierra agachado. La dificultad que describe aparece al volver a ponerse de pie. Identificar esa transición permite precisar la acción que se estudiará.</p>
+        <p><strong>¿Qué información se pierde si solo anotamos «dificultad para trabajar en el huerto»?</strong></p>
+      </section>
+      <section id="stage-2" hidden>
+        <h3>¿Qué ocurre cuando intenta levantarse?</h3>
+        <p><b>Rendimiento.</b> Tras 15 minutos agachado necesita apoyarse con ambos brazos para incorporarse.<br><b>Costo fisiológico.</b> Se registra una frecuencia cardíaca de 105 latidos por minuto.<br><b>Percepción.</b> Refiere fatiga de 8 sobre 10 en las piernas.</p>
+        <p><strong>¿Qué dato proviene del relato de la persona y cuál requiere una medición?</strong></p>
+      </section>
+    </div>
+  </div>
+  <h3>¿Qué hallazgo pondrías primero?</h3>
+  <p>En el ejemplo, la fuerza de los extensores de rodilla está disminuida en un 30 % y la flexibilidad de los miembros superiores en un 50 %. ¿Cuál de los dos hallazgos ayuda más a explicar la dificultad para levantarse?</p>
+  <details class="answer">
+    <summary>Contrastar con el razonamiento del capítulo</summary>
+    <p>El capítulo da prioridad a la fuerza de los extensores de rodilla por su participación al ponerse de pie. La flexibilidad de los brazos también importa cuando la persona busca apoyo. El orden depende de cuánto influye cada hallazgo en la acción que quiere realizar.</p><p>Para discutir en clase, ¿cambiaría el orden si la dificultad fuera alcanzar una rama alta?</p>
+  </details>
+  <p class="eq-source">Adaptación del ejemplo de las pp. 49–52, 61–62 y 69. Las preguntas para discutir se prepararon para esta guía.</p>
+  <button class="action" data-open-tab="pauta">Trabajar con la pauta →</button>
+</template>
+
+<template data-section="pauta" data-label="Pauta de trabajo">
+  <div class="worksheet">
+    <h2>Pauta para analizar una actividad cotidiana</h2>
+    <p>Trabaja con el caso del huerto. Marca cada paso después de discutirlo. Al final, explica qué hallazgo priorizarías y cómo se relaciona con lo que la persona quiere seguir haciendo.</p>
+    <div class="tools">
+      <progress value="0" max="5" aria-label="Pasos revisados"></progress>
+      <span role="status"></span>
+      <button class="action" data-reset>Desmarcar todo</button>
+      <button class="eq-cta" data-print>Imprimir pauta</button>
+    </div>
+    <ol class="tasks">
+      <li><label><input type="checkbox" autocomplete="off"><span><strong>Describir el contexto funcional general</strong> <small>pp. 47–49</small><br>Resume la rutina, los apoyos y los antecedentes de salud. ¿Qué actividad tiene un significado especial para la persona?</span></label></li>
+      <li><label><input type="checkbox" autocomplete="off"><span><strong>Delimitar el contexto funcional específico</strong> <small>pp. 49–50</small><br>Describe el movimiento y su propósito. ¿Qué parte de la actividad resulta difícil y para qué necesita hacerla?</span></label></li>
+      <li><label><input type="checkbox" autocomplete="off"><span><strong>Caracterizar el contexto funcional crítico</strong> <small>pp. 50–52</small><br>Distingue rendimiento, costo fisiológico y percepción. Anota cuánto tiempo transcurre, qué apoyo utiliza, qué se mide y qué siente.</span></label></li>
+      <li><label><input type="checkbox" autocomplete="off"><span><strong>Organizar la examinación por dominios</strong> <small>pp. 52–58</small><br>Relaciona la autonomía con función-disfunción, la fuerza y la flexibilidad con movimiento, y los antecedentes con salud-enfermedad. ¿Qué pregunta responde cada prueba?</span></label></li>
+      <li><label><input type="checkbox" autocomplete="off"><span><strong>Jerarquizar y formular una síntesis</strong> <small>pp. 58–67</small><br>Compara los hallazgos con sus referencias. Ordénalos por su impacto al levantarse y redacta una síntesis que integre la función, el movimiento y la salud.</span></label></li>
+    </ol>
+    <p class="eq-source">Adaptación docente del capítulo II de <cite>Razonamiento profesional en kinesiología. Función y disfunción en evolución</cite> (Ediciones UCM, 2023). Las marcas sirven para organizar la discusión en clase.</p>
+    <button class="action" data-open-tab="caso">Volver al caso →</button>
+  </div>
+</template>
+
+<template data-section="libro" data-label="Libro y recursos">
+  <div class="eq-grid">
+    <section>
+      <div class="eq-kicker">Textos de Apoyo a la Docencia · N.º 60</div>
+      <h2>Razonamiento profesional en kinesiología<em>Función y disfunción en evolución</em></h2>
+      <p>Este capítulo orienta a estudiantes de Kinesiología en la evaluación integral de la persona mayor. Propone partir de las actividades que la persona considera importantes para decidir qué evaluar y cómo interpretar los hallazgos.</p>
+      <p>Karimé González Gajardo escribió el capítulo sobre la infancia y Pablo Morales Barrientos, los capítulos sobre la persona mayor y la persona trabajadora.</p>
+      <h3>Referencia del capítulo</h3>
+      <p>Pablo Morales Barrientos (2023). La persona mayor. En P. Morales Barrientos y K. González Gajardo, <cite>Razonamiento profesional en kinesiología: Función y disfunción en evolución</cite> (cap. II, pp. 45–77). Ediciones UCM.</p>
+      <p class="eq-source">Primera edición digital · ISBN 978-956-6067-63-4</p>
+      <div class="eq-links"><a class="eq-cta" href="https://ediciones.ucm.cl/producto/razonamiento-profesional-en-kinesiologia/" target="_blank" rel="noopener">Consultar el libro en Ediciones UCM ↗</a></div>
+    </section>
+    <aside class="eq-note">
+      <h3>Para trabajar con el libro</h3>
+      <p><strong>Preguntas de autoevaluación · p. 68</strong><br>Repasa los contextos funcionales y los criterios para ordenar los problemas.</p>
+      <p><strong>El huerto · p. 69</strong><br>Compara tu síntesis con la justificación de cada hallazgo y el diagnóstico kinésico del ejemplo.</p>
+      <p><strong>Instrumentos · pp. 70–74</strong><br>Localiza la Evaluación Funcional del Adulto Mayor (EFAM), el Minimental abreviado y el índice de Barthel. ¿Qué información aporta cada uno?</p>
+      <p class="eq-source">La editorial ofrece el PDF gratuito. La pauta y el caso interactivo de este sitio son adaptaciones para la docencia.</p>
+    </aside>
+  </div>
+  <div class="guide-credit"><span>Del mismo libro</span><a class="action" href="persona-trabajadora.html">Capítulo III · La persona trabajadora →</a></div>
+</template>
+</main>
+<footer><div class="wrap foot"><span>Pablo Morales Barrientos</span><span>Talca, Chile</span></div></footer>
+<script>'use strict';
+const view = document.body.dataset.view;
+const menu = document.querySelector('#menu');
+const nav = document.querySelector('#nav');
+const lines = document.querySelector('#lineas-menu');
+const current = nav.querySelector('[data-link="'+view+'"]');
+current?.setAttribute('aria-current','page');
+if (lines.contains(current)) lines.querySelector('summary').classList.add('active');
+function closeMenu(){
+  lines.open=false;
+  nav.classList.remove('shown');
+  menu.setAttribute('aria-expanded','false');
+}
+menu.onclick=()=>{menu.setAttribute('aria-expanded', String(nav.classList.toggle('shown')));lines.open=false};
+document.addEventListener('click', e=>{
+  if(!lines.contains(e.target)) lines.open=false;
+  if(!e.target.closest('header')) closeMenu();
+});
+document.addEventListener('keydown', e=>{
+  if(e.key!=='Escape')return;
+  if(lines.open){lines.open=false;lines.querySelector('summary').focus()}
+  else if(nav.classList.contains('shown')){closeMenu();menu.focus()}
+});
+nav.addEventListener('focusout',e=>{if(e.relatedTarget && !nav.contains(e.relatedTarget)) closeMenu()});
+
+// Ilustraciones decorativas independientes de cualquier conjunto de datos.
+const svg=(box,body,cl='')=>'<svg aria-hidden="true" focusable="false" class="'+cl+'" viewBox="'+box+'" preserveAspectRatio="none" fill="none" stroke="currentColor" xmlns="http://www.w3.org/2000/svg">'+body+'</svg>';
+const path=(d,attrs='')=>'<path d="'+d+'" '+attrs+'/>';
+const circle=(x,y,r,attrs='')=>'<circle cx="'+x+'" cy="'+y+'" r="'+r+'" '+attrs+'/>';
+const repeat=(n,fn)=>Array.from({length:n},(_,i)=>fn(i)).join('');
+const fill='fill="currentColor" stroke="none"';
+const wave=document.querySelector('.contours');
+if(wave){
+  wave.innerHTML=svg('0 0 750 460',repeat(40,i=>{
+    const t=i/39;
+    return path('M-10 '+(214+128*t)+' C170 '+(145+302*t)+' 277 '+(425-273*t)+' 446 '+(164+120*t)+' S656 '+(60+350*t)+' 770 '+(23+272*t),'stroke="#478d85" stroke-width=".82" opacity=".39"')
+  })+repeat(4,i=>circle([82,462,498,520][i],[304,189,236,102][i],[3,3,5,2.3][i],'fill="#59978e" stroke="none"')));
+}
+function hills(){
+  let s=circle(279,36,24,'fill="#deb577" stroke="none" opacity=".9"');
+  const ridges=[
+    [[0,69],[47,42],[67,49],[100,31],[121,38],[165,15],[180,26],[194,25],[242,51],[277,37],[309,48],[349,28],[400,43]],
+    [[0,48],[48,54],[77,46],[125,69],[147,53],[205,37],[229,41],[259,57],[314,60],[400,39]],
+    [[0,60],[53,75],[110,67],[160,82],[206,70],[258,76],[325,53],[371,63],[400,54]],
+    [[0,74],[85,96],[155,84],[211,90],[284,69],[338,72],[400,49]]];
+  ridges.forEach((pts,i)=>{
+    let d='M0 '+pts[0][1];
+    for(let j=1;j<pts.length;j++){
+      const [x,y]=pts[j], [ox,oy]=pts[j-1];
+      const n=Math.ceil((x-ox)/2);
+      for(let k=1;k<=n;k++){
+        let a=k/n,xx=ox+a*(x-ox),yy=oy+a*(y-oy)+(Math.sin(xx*.6)+Math.cos(xx*.28)+Math.sin(xx*3.6))*(1.25-i*.23);
+        d+='L'+xx.toFixed(1)+' '+yy.toFixed(1);
+      }
+    }
+    s+=path(d+'V114H0Z','fill="var(--tint)" stroke="none"')+path(d+'V114H0Z','fill="currentColor" stroke="none" opacity="'+(.15+.13*i)+'"');
+    s+=repeat(12,k=>path(d,'transform="translate(0 '+(k*2.6)+')" stroke-width=".6" opacity="'+(.4-k*.028)+'"'));
+  });
+  for (let i=0;i<97;i++){
+    const x=(i*43.7)%405, y=114+8*Math.sin(x/83)-.053*x, h=7+8*(1+Math.sin(i*3.23))+8*(1+Math.cos(x/41));
+    s+=path('M'+x+' '+(y-h)+'l-3 '+h*.55+'h1.6l-4 '+h*.47+'h11l-4 '+(-h*.47)+'h1.4z','fill="var(--tone)" stroke="none" opacity=".68"')
+  }
+  return s+path('M0 109 Q120 120 220 103 T400 84 V115H0Z','fill="var(--tone)" stroke="none" opacity=".73"');
+}
+function book(){
+  const half=path('M200 101 Q143 73 61 90 L60 82 Q140 63 200 96','fill="currentColor" stroke-width="1.8"')+
+  repeat(12,i=>path('M200 96 Q'+(130+i*2)+' '+(65-i*5.8)+' '+(65+i*5.6)+' '+(79-i*5.8)+' L'+(69+i*5.6)+' '+(82-i*5.8)+' Q145 '+(68-i*5)+' 200 98','stroke-width="1" fill="var(--tint)"'))+
+  repeat(6,i=>path('M200 93 Q171 '+(19+i*5)+' '+(137+i*5)+' '+(15+i*.8)+' Q185 '+(30+i*2)+' 200 93','stroke-width=".9" opacity=".9"'));
+  return repeat(23,i=>path('M200 15V'+(i%3?4:0),'transform="rotate('+(-83+i*7.55)+' 200 93)" stroke-width="1" opacity=".7"'))+
+  path('M0 94 Q107 76 200 101 Q310 78 400 94 M0 99 Q136 83 200 104 Q294 85 400 98','opacity=".45"')+
+  half+'<g transform="translate(400 0) scale(-1 1)">'+half+'</g>'+circle(200,35,4,fill)+circle(200,52,2,fill);
+}
+function network(){
+  const points=[[-10,63],[30,83],[63,43],[86,92],[108,62],[145,26],[173,77],[205,95],[223,39],[256,67],[291,16],[324,53],[355,85],[382,34],[420,71],[40,110],[141,124],[233,119],[305,103],[343,10],[181,5],[276,86],[9,29]];
+  let s=repeat(13,i=>path('M-10 '+(84+i*3)+' C110 '+(14+i*1.2)+' 178 '+(183-i*6.5)+' 410 '+(12+i*6),'opacity=".34" stroke-width=".7"'));
+  points.forEach(([x,y],i)=>points.slice(i+1).forEach(([a,b])=>{if(Math.hypot(a-x,b-y)<93)s+=path('M'+x+' '+y+'L'+a+' '+b,'opacity=".6" stroke-width=".9"')}));
+  points.forEach(([x,y],i)=>{let r=[2.7,4,6,3.6,8,5][i%6];s+=circle(x,y,r+1.5,'fill="var(--tint)" stroke="none"')+circle(x,y,r,i%3===0?'fill="var(--tint)" stroke-width="1.5"':fill)});
+  return s;
+}
+for(const card of document.querySelectorAll('.card,.banner')){
+  const art=card.classList.contains('envejecimiento')?hills():card.classList.contains('formacion')?book():network();
+  card.insertAdjacentHTML('beforeend',svg('0 0 400 110',art,'art'));
+  if(card.classList.contains('card'))card.insertAdjacentHTML('beforeend',svg('0 0 24 24',path('M5 12h14m-6-6 6 6-6 6','stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"'),'arrow'));
+}
+
+// Las líneas vacías mantienen la vista de ejemplo. Las fichas aportan su propio contenido.
+const sections=[
+  ['resena','Reseña','Sin investigaciones por ahora','Aquí aparecerán la pregunta de investigación, los objetivos y una breve descripción del estudio.','M5 3h10l4 4v14H5z M14 3v5h5 M8 12h8M8 16h5'],
+  ['articulo','Artículo','Sin artículos vinculados','Cada publicación tendrá un enlace a la revista o a su DOI.','M10 6H4v14h14v-6 M13 3h8v8M21 3 10 14'],
+  ['graficos','Gráficos','Sin gráficos disponibles','Los gráficos interactivos permitirán explorar los resultados del estudio y consultar su metodología.','M3 3v18h18 M8 16v-4m5 4V6m5 10V9'],
+  ['datos','Datos','Sin datos para descargar','Aquí se podrán consultar las fuentes originales y descargar los datos agregados autorizados, junto con su diccionario de variables.','M12 3v12 M6 10l6 6 6-6 M4 15v6h16v-6'],
+  ['anexos','Material anexo','Sin material anexo','Esta sección reunirá instrumentos de recolección de datos, protocolos y otros recursos con permiso de difusión.','M9 13l7-7a2 2 0 1 1 3 3L9 19a4 4 0 0 1-6-6L13 3a5 5 0 0 1 7 0']
+];
+const tablist=document.querySelector('.tabs');
+if(tablist){
+  if(tablist.hasAttribute('data-guide')){
+    sections.splice(0,sections.length,...Array.from(document.querySelectorAll('template[data-section]'),
+      t=>[t.dataset.section,t.dataset.label]));
+  }
+  // Una revisión puede dedicar la tercera pestaña a un mapa de instrumentos.
+  if(document.querySelector('template[data-section="instrumentos"]')){
+    sections[2][0]='instrumentos';
+    sections[2][1]='Instrumentos';
+  }
+  const panels=document.querySelector('.panels');
+  function activate(index,focus=false){
+    Array.from(tablist.children).forEach((tab,i)=>{
+      const selected=i===index;
+      tab.setAttribute('aria-selected',String(selected));
+      tab.tabIndex=selected?0:-1;
+      panels.children[i].hidden=!selected;
+      if(selected && focus)tab.focus();
+    });
+  }
+  sections.forEach(([id,label,title,description,icon],i)=>{
+    const tab=document.createElement('button');
+    tab.id='tab-'+id;
+    tab.setAttribute('role','tab');
+    tab.setAttribute('aria-controls','panel-'+id);
+    const content=document.querySelector('template[data-section="'+id+'"]');
+    tab.textContent=content?.dataset.label || label;
+    function navigate(n,focus=false){
+      activate(n,focus);
+      if(tablist.hasAttribute('data-study')) history.replaceState(null,'','#'+sections[n][0]);
+    }
+    tab.onclick=()=>navigate(i);
+    tab.onkeydown=e=>{
+      const n=sections.length;
+      const dest={ArrowRight:(i+1)%n,ArrowLeft:(i+n-1)%n,Home:0,End:n-1}[e.key];
+      if(dest!==undefined){e.preventDefault();navigate(dest,true)}
+    };
+    tablist.append(tab);
+    const panel=document.createElement('div');
+    panel.id='panel-'+id;
+    panel.tabIndex=0;
+    panel.setAttribute('role','tabpanel');
+    panel.setAttribute('aria-labelledby',tab.id);
+    if(content)panel.replaceChildren(content.content.cloneNode(true));
+    else panel.innerHTML=svg('0 0 24 24',path(icon,'stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"'))+'<h3>'+title+'</h3><p>'+description+'</p>';
+    panels.append(panel);
+  });
+  const fromHash=()=>activate(Math.max(0,sections.findIndex(s=>'#'+s[0]===location.hash)));
+  fromHash();
+  if(tablist.hasAttribute('data-study')){
+    window.addEventListener('hashchange',fromHash);
+    panels.addEventListener('click',e=>{
+      const button=e.target.closest('[data-open-tab]');
+      if(!button)return;
+      const target=document.getElementById('tab-'+button.dataset.openTab);
+      target.click();
+      target.focus({preventScroll:true});
+      tablist.scrollIntoView({block:'start'});
+    });
+  }
+}
+</script>
+<script>'use strict';
+{
+  const options = document.querySelectorAll('.choices button');
+  for (const option of options) {
+    option.addEventListener('click', () => {
+      for (const item of options) {
+        const active = item === option;
+        item.setAttribute('aria-pressed', String(active));
+        document.getElementById(item.getAttribute('aria-controls')).hidden = !active;
+      }
+    });
+  }
+
+  const sheet = document.querySelector('.worksheet');
+  const checks = [...sheet.querySelectorAll('input')];
+  const reset = sheet.querySelector('[data-reset]');
+  function updateProgress() {
+    const done = checks.filter(input => input.checked).length;
+    sheet.querySelector('progress').value = done;
+    sheet.querySelector('[role="status"]').textContent = done + ' de ' + checks.length + ' pasos revisados';
+    reset.disabled = !done;
+  }
+  sheet.addEventListener('change', updateProgress);
+  reset.addEventListener('click', () => {
+    checks.forEach(input => input.checked = false);
+    updateProgress();
+    checks[0].focus();
+  });
+  sheet.querySelector('[data-print]').addEventListener('click', () => window.print());
+  updateProgress();
+}
+</script>
+</body>
+</html>
